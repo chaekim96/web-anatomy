@@ -256,7 +256,7 @@
     "date": "2026-10-14"
   },
   "page:/": {
-    "hash": "3ce1af3f66de",
+    "hash": "68c1645d2318",
     "date": "2026-12-18"
   },
   "page:/basics": {
@@ -264,7 +264,11 @@
     "date": "2026-11-07"
   },
   "page:/testing-launching-and-monitoring": {
-    "hash": "c7589ecdafa0",
+    "hash": "83e300ba5c73",
+    "date": "2026-12-18"
+  },
+  "page:/search-and-ai-answers": {
+    "hash": "4326575d2e86",
     "date": "2026-12-18"
   },
   "page:/api-calls": {
@@ -296,7 +300,7 @@
     "date": "2026-12-18"
   },
   "page:/agents": {
-    "hash": "0005d6fbca18",
+    "hash": "202bb491a76f",
     "date": "2026-12-18"
   }
 }

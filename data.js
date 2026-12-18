@@ -369,7 +369,9 @@ window.START = [
     { title: "Simple version", href: "/basics", summary: "A website explained as a restaurant." },
     { title: "System breakdowns", href: "/#systems", summary: "Four animated diagrams of how the pieces fit." },
     { title: "Testing, launching and monitoring", page: "testing-launching-and-monitoring", summary: "How a change gets checked, launched carefully, watched and undone, told through a coffee shop.",
-      description: "How testing, launching and monitoring work, step by step: why check before launch, unit, integration and end-to-end tests, the path to launch, gradual releases and feature flags, logs, metrics, traces and alerts, and rolling back. Explained with a coffee shop." } ] },
+      description: "How testing, launching and monitoring work, step by step: why check before launch, unit, integration and end-to-end tests, the path to launch, gradual releases and feature flags, logs, metrics, traces and alerts, and rolling back. Explained with a coffee shop." },
+    { title: "How search and AI answers find you", page: "search-and-ai-answers", summary: "How a page gets found, read, understood and chosen by search, and how AI answers find it, told through a nearby cafe.",
+      description: "How search and AI answers find a website, step by step: crawling and indexing, robots.txt versus noindex, text in the HTML versus scripts, titles and structured data, what decides ranking, how AI assistants answer, cited versus mentioned versus clicked, separate AI crawlers and why it all starts with the website." } ] },
   { id: "apps", name: "How apps work", hue: "backend", stops: [
     { title: "API calls", page: "api-calls", summary: "How an app asks another system to do something, told through a coffee order.",
       description: "How an API call works, step by step: what an API is, what a request contains, how the reply and error codes read, why keys stay on the server and how to retry without ordering twice. Explained with a coffee order." },
