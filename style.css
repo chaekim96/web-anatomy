@@ -378,7 +378,7 @@ b, strong { font-weight: 600; }
 .sd-head h3 { font-size: 22px; }
 .sd-head p { color: var(--ink-2); margin: 8px 0 0; max-width: 72ch; }
 .sd-art { margin: 20px 0 4px; }
-.sd-art svg { display: block; width: 100%; height: auto; }
+.sd-art svg { display: block; width: 100%; height: auto; overflow: visible; }
 .sd-wide { display: none !important; }
 .sd-tall { max-width: 440px; margin: 0 auto; }
 @media (min-width: 900px) { .sd-wide { display: block !important; } .sd-tall { display: none !important; } }

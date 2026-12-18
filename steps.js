@@ -17,7 +17,13 @@ const svgEl = (tag, attrs = {}) => {
   for (const [k, v] of Object.entries(attrs)) n.setAttribute(k, v);
   return n;
 };
-window.WA = { el, svgEl, reduced };
+/* Animation speed lives here. Tune these to speed everything up or down:
+   hopMs: how long a packet takes to cross one wire.
+   readBaseMs + readPerCharMs * caption length: reading time, counted after the movement ends. */
+const TIMING = { hopMs: 1100, readBaseMs: 3200, readPerCharMs: 50 };
+const JOURNEY_TIMING = { hopMs: 850, readBaseMs: 2500, readPerCharMs: 35 }; // homepage journey: longer captions, so a brisker pace
+const stepMs = (text, hops, t = TIMING) => t.hopMs * hops + t.readBaseMs + t.readPerCharMs * text.length;
+window.WA = { el, svgEl, reduced, JOURNEY_TIMING, stepMs };
 
 /* ── 3 · System breakdowns: step-through diagrams ──────
    Reusable: any <figure class="sd"> with SVG(s) in .sd-art and an <ol class="sd-steps">.
@@ -57,7 +63,7 @@ function stepper(fig) {
   const stopAt = path => { const L = path.getTotalLength(); return Math.max(L / 2, L - 17); }; // packet stops just short of the node
   const at = (g, p) => { g.setAttribute("transform", `translate(${p.x} ${p.y})`); g.classList.add("seen"); };
   const slide = (g, path, mine) => new Promise(done => {
-    const len = stopAt(path), dur = 800, t0 = performance.now();
+    const len = stopAt(path), dur = TIMING.hopMs, t0 = performance.now();
     at(g, path.getPointAtLength(0));
     (function f(now) {
       if (mine !== token) return done();
@@ -102,14 +108,14 @@ function stepper(fig) {
     (svg._pk || []).forEach((g, k) => { if (k >= (groups.at(-1) || []).length) g.classList.remove("seen"); });
   }
 
-  const dwell = () => 2400 + steps[i].textContent.length * 40;
+  const hopsOf = li => (li.dataset.move || "").split(/\s+/).filter(Boolean).length; // sequential hops
   function setPlayLabel() {
     bPlay.textContent = playing ? "❚❚ Pause" : i === last ? "↻ Replay" : "▶ Play";
     bPlay.setAttribute("aria-label", playing ? "Pause" : i === last ? "Replay from the start" : "Play");
   }
   function stop() { clearTimeout(timer); playing = false; setPlayLabel(); }
   function tick() {
-    timer = setTimeout(() => { if (i === last) return stop(); show(i + 1, true); tick(); }, dwell() + 800);
+    timer = setTimeout(() => { if (i === last) return stop(); show(i + 1, true); tick(); }, stepMs(steps[i].textContent, hopsOf(steps[i])));
   }
   function play() {
     if (sdCurrent && sdCurrent !== stop) sdCurrent();

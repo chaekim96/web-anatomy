@@ -2,7 +2,7 @@
   const LAYERS = window.LAYERS, TERMS = window.TERMS, JOURNEY = window.JOURNEY;
   const byId = Object.fromEntries(TERMS.map(t => [t.id, t]));
   const layerOf = Object.fromEntries(LAYERS.map(l => [l.id, l]));
-  const { el, svgEl, reduced } = window.WA; // from steps.js
+  const { el, svgEl, reduced, JOURNEY_TIMING, stepMs } = window.WA; // from steps.js
   const $ = s => document.querySelector(s);
   const termChip = id => el("button", { class: "chip", type: "button", onclick: () => openTerm(id) },
     el("span", { class: "dot", style: `background:var(--l-${byId[id].layer})` }), byId[id].term);
@@ -74,20 +74,21 @@
     if (!animate || reduced || frames.length === 1) {
       packet.style.transform = frames[frames.length - 1].transform;
     } else {
-      packet.animate(frames, { duration: 650 * (frames.length - 1), easing: "ease-in-out", fill: "forwards" })
+      packet.animate(frames, { duration: JOURNEY_TIMING.hopMs * (frames.length - 1), easing: "ease-in-out", fill: "forwards" })
         .finished.then(() => { packet.style.transform = frames[frames.length - 1].transform; }).catch(() => {});
     }
   }
 
   function go(i) { step = (i + JOURNEY.length) % JOURNEY.length; render(); }
-  function stop() { clearInterval(timer); timer = null; $("#j-play").textContent = "▶ Play"; $("#j-play").setAttribute("aria-label", "Play"); }
+  function stop() { clearTimeout(timer); timer = null; $("#j-play").textContent = "▶ Play"; $("#j-play").setAttribute("aria-label", "Play"); }
   $("#j-prev").onclick = () => { stop(); go(step - 1); };
   $("#j-next").onclick = () => { stop(); go(step + 1); };
   $("#j-play").onclick = () => {
     if (timer) return stop();
     $("#j-play").textContent = "❚❚ Pause"; $("#j-play").setAttribute("aria-label", "Pause");
     if (step === JOURNEY.length - 1) go(0);
-    timer = setInterval(() => step === JOURNEY.length - 1 ? stop() : go(step + 1), 4200);
+    const tick = () => { timer = setTimeout(() => { if (step === JOURNEY.length - 1) return stop(); go(step + 1); tick(); }, stepMs(JOURNEY[step].text, JOURNEY[step].move.length - 1, JOURNEY_TIMING)); };
+    tick();
   };
   $("#j-steps").replaceChildren(...JOURNEY.map((s, i) =>
     el("li", {}, el("button", { type: "button", title: s.title, onclick: () => { stop(); go(i); } }, `${i + 1}. ${s.title}`))));

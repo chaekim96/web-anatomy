@@ -372,7 +372,8 @@ window.START = [
   { id: "apps", name: "How apps work", hue: "backend", stops: [
     { title: "API calls", page: "api-calls", summary: "How an app asks another system to do something, told through a coffee order.",
       description: "How an API call works, step by step: what an API is, what a request contains, how the reply and error codes read, why keys stay on the server and how to retry without ordering twice. Explained with a coffee order." },
-    { title: "Databases" },
+    { title: "Databases", page: "databases", summary: "Where an app remembers things: tables, queries, indexes and transactions, told through a coffee shop.",
+      description: "How databases work, step by step: why an app needs one, how tables link, how a SQL query picks rows, how an index speeds lookups, what a transaction guarantees and how to pick a kind. Explained with a coffee shop." },
     { title: "Logins and security" },
     { title: "Events and background work" },
     { title: "Systems design" } ] },
