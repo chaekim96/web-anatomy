@@ -24,7 +24,7 @@
       ]
     },
     {
-      "source": "/(style.css|app.js|data.js)",
+      "source": "/(style.css|steps.js|app.js|data.js)",
       "headers": [
         {
           "key": "Cache-Control",

@@ -32,15 +32,19 @@ python3 -m http.server 8000
 
 ## Build
 
-The site has no build step to *run* it, but some parts are generated. After editing any page, `data.js`, `app.js` or `style.css`:
+The site has no build step to *run* it, but some parts are generated. After editing any page, `data.js`, `app.js`, `steps.js` or `style.css`:
 
 ```
 node scripts/build.mjs
 ```
 
-This regenerates `terms/<id>.html` (one page per term), `terms/index.html`, the server-rendered term list and term count inside `index.html` (so crawlers and no-JS visitors get every definition), and `sitemap.xml`. It also stamps every link to `style.css`, `app.js` and `data.js` with a content fingerprint (`style.css?v=…`). `vercel.json` caches those three files for a year, so a changed file must get a new URL. Sitemap `lastmod` dates only change when a page's content changes, not its styling (tracked in `scripts/lastmod.json`). Commit everything it writes.
+This regenerates `terms/<id>.html` (one page per term), `terms/index.html`, the server-rendered term list and term count inside `index.html` (so crawlers and no-JS visitors get every definition), and `sitemap.xml`. It also stamps every link to `style.css`, `steps.js`, `app.js` and `data.js` with a content fingerprint (`style.css?v=…`). `vercel.json` caches those four files for a year, so a changed file must get a new URL. Sitemap `lastmod` dates only change when a page's content changes, not its styling (tracked in `scripts/lastmod.json`). Commit everything it writes.
 
 A `pre-push` hook in `.githooks/` runs the build and blocks the push if it changed anything, so a stale fingerprint can't ship. In a fresh clone, enable it once with `git config core.hooksPath .githooks`.
+
+## Add a deep-dive page
+
+Deep-dive pages (such as `/api-calls`) are listed in `window.START` in `data.js`, the same list that draws the "Where to start" map. To publish one: write its `<main>` content in `pages/<slug>.html`, give its stop in `START` a `page: "<slug>"` (plus `title`, `summary`, optional `description`), then run `node scripts/build.mjs`. The build writes `/<slug>.html` with the shared head, header and footer, canonical, JSON-LD, a fingerprinted `steps.js`, a sitemap entry and the map link. Render its share card with `node scripts/build-cards.mjs page-<slug>` (needs Chrome). Put `<!-- route -->` in the page for the "you are here" strip. Step-through diagrams use `<figure class="sd">` and `steps.js`.
 
 ## Add an entry
 

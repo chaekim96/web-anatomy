@@ -359,3 +359,25 @@ window.TERMS = [
     body: "Astro, Eleventy, Hugo and Jekyll take Markdown or data plus layouts and output plain HTML. A 100-line Python script that fills templates is a static site generator too.",
     related: ["static-site", "rendering", "ci-cd"] }
 ];
+
+/* Where to start: three routes through the site, one stop per page.
+   A stop with `page` is a deep-dive page: scripts/build.mjs builds /<page> from pages/<page>.html
+   (its head tags, sitemap entry and share card come from this entry). A stop with only `href`
+   is an existing page or section. A stop with neither shows as "Coming soon". */
+window.START = [
+  { id: "web", name: "How websites work", hue: "hosting", stops: [
+    { title: "Simple version", href: "/basics", summary: "A website explained as a restaurant." },
+    { title: "System breakdowns", href: "/#systems", summary: "Four animated diagrams of how the pieces fit." },
+    { title: "Testing, launching and monitoring" } ] },
+  { id: "apps", name: "How apps work", hue: "backend", stops: [
+    { title: "API calls", page: "api-calls", summary: "How an app asks another system to do something, told through a coffee order.",
+      description: "How an API call works, step by step: what an API is, what a request contains, how the reply and error codes read, why keys stay on the server and how to retry without ordering twice. Explained with a coffee order." },
+    { title: "Databases" },
+    { title: "Logins and security" },
+    { title: "Events and background work" },
+    { title: "Systems design" } ] },
+  { id: "ai", name: "How AI works", hue: "assets", stops: [
+    { title: "How AI models work" },
+    { title: "Prompting" },
+    { title: "Agents" } ] }
+];

@@ -256,11 +256,15 @@
     "date": "2026-10-14"
   },
   "page:/": {
-    "hash": "c1631e8c8011",
+    "hash": "b8ee68e48f54",
     "date": "2026-12-18"
   },
   "page:/basics": {
     "hash": "49046e68697c",
     "date": "2026-11-07"
+  },
+  "page:/api-calls": {
+    "hash": "cc702f3d2e7d",
+    "date": "2026-12-18"
   }
 }

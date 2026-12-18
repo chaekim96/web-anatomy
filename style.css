@@ -422,3 +422,45 @@ b, strong { font-weight: 600; }
 .sd-w.off { opacity: .3; stroke-dasharray: 2 5; }
 .sd-ctl .btn, .sd-ctl .count { white-space: nowrap; }
 @media (max-width: 420px) { .sd-ctl { gap: 6px; } .sd-ctl .btn { padding: 8px 10px; } }
+
+/* deep-dive pages and the homepage map */
+.sd-kicker { font: 600 12px var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--ink-3); margin: 0 0 6px; }
+.sd-head h2 { font-size: 22px; }
+.sd-n.later { opacity: .3; }
+.sd-n { transition: opacity .3s; }
+.sd-c { fill: var(--ink); font: 500 12px var(--mono); }
+.sd-s.act { fill: var(--accent-text); font-weight: 600; }
+.sd-e.lostx { fill: var(--l-quality); font-weight: 600; }
+.sd-w.err.dash { stroke-dasharray: 5 5; }
+.dd-route { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin: 0 0 20px; font-size: 13px; }
+.dd-route-name { color: var(--c); font-weight: 600; text-decoration: none; }
+.dd-route ol { display: flex; flex-wrap: wrap; gap: 4px 6px; list-style: none; margin: 0; padding: 0; }
+.dd-route li { color: var(--ink-2); }
+.dd-route li:not(:last-child)::after { content: "›"; margin-left: 6px; color: var(--ink-3); }
+.dd-route li[aria-current] { color: var(--ink); font-weight: 600; }
+.dd-route li.soon, .dd-route li.soon span { color: var(--ink-3); }
+.dd-recap { padding-bottom: 8px; }
+.dd-recap h2 { font-size: clamp(24px, 3.4vw, 32px); margin-bottom: 14px; }
+.dd-recap ul { margin: 0 0 20px; padding-left: 22px; color: var(--ink-2); max-width: 68ch; display: grid; gap: 6px; }
+.dd-next { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; max-width: 68ch; box-shadow: var(--shadow); }
+
+.routes { display: grid; gap: 14px; }
+@media (min-width: 900px) { .routes { grid-template-columns: repeat(3, 1fr); gap: 18px; } }
+.route { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 18px 18px 14px; box-shadow: var(--shadow); border-top: 4px solid var(--c); }
+.route h3 { font-size: 18px; margin-bottom: 12px; }
+.stops { list-style: none; margin: 0; padding: 0; position: relative; }
+.stops::before { content: ""; position: absolute; left: 7px; top: 12px; bottom: 12px; width: 2px; background: color-mix(in srgb, var(--c) 35%, var(--surface)); }
+.stop { position: relative; padding: 0 0 12px 30px; }
+.stop:last-child { padding-bottom: 0; }
+.stop::before { content: ""; position: absolute; left: 0; top: 7px; width: 16px; height: 16px; box-sizing: border-box; border-radius: 50%; background: var(--c); border: 3px solid var(--surface); box-shadow: 0 0 0 2px var(--c); }
+.stop a { display: block; text-decoration: none; color: var(--ink); border-radius: 10px; padding: 4px 8px; margin: 0 -8px; }
+.stop a:hover { background: var(--hi); }
+.stop-t { display: block; font-weight: 600; }
+.stop-s { display: block; font-size: 13px; color: var(--ink-2); line-height: 1.45; }
+.stop.soon { padding-top: 4px; }
+.stop.soon::before { background: var(--surface); box-shadow: 0 0 0 2px var(--ink-3); top: 11px; }
+.stop.soon .stop-t { color: var(--ink-3); font-weight: 500; }
+.stop.soon .stop-s { color: var(--ink-3); font-size: 12px; font-style: italic; }
+@media (prefers-reduced-motion: reduce) { .sd-n { transition: none; } }
+.sd-e { paint-order: stroke; stroke: var(--surface); stroke-width: 3px; stroke-linejoin: round; }
+.sd-head .sd-kicker { margin: 0 0 6px; }
