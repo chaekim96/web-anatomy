@@ -256,7 +256,7 @@
     "date": "2026-10-14"
   },
   "page:/": {
-    "hash": "8c1c68d0ebde",
+    "hash": "19e35519ac3f",
     "date": "2026-12-18"
   },
   "page:/basics": {
@@ -264,11 +264,15 @@
     "date": "2026-11-07"
   },
   "page:/api-calls": {
-    "hash": "10c90d3e38d3",
+    "hash": "eea11a29716e",
     "date": "2026-12-18"
   },
   "page:/databases": {
-    "hash": "be621b1923be",
+    "hash": "b7c16202651d",
+    "date": "2026-12-18"
+  },
+  "page:/logins-and-security": {
+    "hash": "d4b2796c5f18",
     "date": "2026-12-18"
   }
 }

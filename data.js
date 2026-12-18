@@ -374,7 +374,8 @@ window.START = [
       description: "How an API call works, step by step: what an API is, what a request contains, how the reply and error codes read, why keys stay on the server and how to retry without ordering twice. Explained with a coffee order." },
     { title: "Databases", page: "databases", summary: "Where an app remembers things: tables, queries, indexes and transactions, told through a coffee shop.",
       description: "How databases work, step by step: why an app needs one, how tables link, how a SQL query picks rows, how an index speeds lookups, what a transaction guarantees and how to pick a kind. Explained with a coffee shop." },
-    { title: "Logins and security" },
+    { title: "Logins and security", page: "logins-and-security", summary: "Who you are, what you may do, and how a site keeps both safe, told through a coffee shop.",
+      description: "How logins and security work, step by step: authentication versus authorization, storing passwords safely, session cookies, Sign in with a provider, two-step verification and passkeys, and the common ways in with their fixes. Explained with a coffee shop." },
     { title: "Events and background work" },
     { title: "Systems design" } ] },
   { id: "ai", name: "How AI works", hue: "assets", stops: [
