@@ -256,7 +256,7 @@
     "date": "2026-10-14"
   },
   "page:/": {
-    "hash": "a011e8002e11",
+    "hash": "771408eec721",
     "date": "2026-12-18"
   },
   "page:/basics": {
@@ -264,19 +264,23 @@
     "date": "2026-11-07"
   },
   "page:/api-calls": {
-    "hash": "b991400a3a27",
+    "hash": "805cd268714e",
     "date": "2026-12-18"
   },
   "page:/databases": {
-    "hash": "77152b4b453f",
+    "hash": "69f1af889402",
     "date": "2026-12-18"
   },
   "page:/logins-and-security": {
-    "hash": "d7c106c96b85",
+    "hash": "a67216e4e48f",
     "date": "2026-12-18"
   },
   "page:/events-and-background-work": {
-    "hash": "253d00f01859",
+    "hash": "df6908554306",
+    "date": "2026-12-18"
+  },
+  "page:/systems-design": {
+    "hash": "8ddc08da2ef5",
     "date": "2026-12-18"
   }
 }
