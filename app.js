@@ -98,7 +98,7 @@
   /* ── 2 · Layer stack ─────────────────────────────────── */
   const GROUPS = { network: "Underneath: the visitor never sees it", html: "The page: what visitors experience", seo: "Around everything" };
   const stack = $("#layer-stack");
-  for (const l of LAYERS) {
+  for (const l of LAYERS.filter(l => l.stack !== false)) { // AI isn't a layer of a website, so it stays out of this picture
     if (GROUPS[l.id]) stack.append(el("div", { class: "stack-label" }, GROUPS[l.id]));
     const count = TERMS.filter(t => t.layer === l.id).length;
     stack.append(el("button", { class: "layer", type: "button", onclick: () => { setFilter(l.id); $("#encyclopedia").scrollIntoView(); } },
@@ -122,6 +122,8 @@
   let filter = "all";
   const q = $("#q"), list = $("#terms"), filters = $("#filters");
 
+  // Words match from their start, so "rag" finds RAG but not "storage".
+  const searchable = s => ` ${s.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, " ")}`;
   const cards = TERMS.map(t => {
     const body = el("div", { class: "t-body" }, el("p", {}, t.body));
     if (t.code) body.append(el("pre", { class: "code" }, el("code", {}, t.code)));
@@ -136,7 +138,7 @@
       d.classList.toggle("open", d.open);
       if (d.open) history.replaceState(null, "", `#${t.id}`);
     });
-    d._text = `${t.term} ${t.short} ${t.body} ${layerOf[t.layer].name}`.toLowerCase();
+    d._text = searchable(`${t.term} ${t.short} ${t.body} ${layerOf[t.layer].name}`);
     d._layer = t.layer;
     return d;
   });
@@ -147,10 +149,10 @@
       el("span", { class: "dot", style: `background:var(--l-${l.id})` }), l.name)));
 
   function apply() {
-    const words = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+    const words = searchable(q.value).split(" ").filter(Boolean);
     let shown = 0;
     for (const c of cards) {
-      const ok = (filter === "all" || c._layer === filter) && words.every(w => c._text.includes(w));
+      const ok = (filter === "all" || c._layer === filter) && words.every(w => c._text.includes(` ${w}`));
       c.hidden = !ok; if (ok) shown++;
     }
     $("#enc-empty").hidden = shown > 0;

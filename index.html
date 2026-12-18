@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Anatomy of a Website · How the web works, visualized</title>
-  <meta name="description" content="An illustrated encyclopedia of a website: follow a request from DNS to pixels, see how one <head> becomes a search result, a social card and an AI answer, and look up 64 terms.">
+  <meta name="description" content="An illustrated encyclopedia of a website: follow a request from DNS to pixels, see how one <head> becomes a search result, a social card and an AI answer, and look up 87 terms.">
   <meta property="og:title" content="Anatomy of a Website">
   <meta property="og:description" content="How the web works, visualized: from DNS to pixels to search results and AI answers.">
   <meta property="og:type" content="website">
@@ -20,7 +20,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/poppins-regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/style.css?v=be9322a953">
+  <link rel="stylesheet" href="/style.css?v=db19ff06ff">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -241,7 +241,7 @@
         <span class="num">04</span>
         <div>
           <h2 id="head-h">One head, three audiences</h2>
-          <p>Visitors never see the <code>&lt;head&gt;</code>, but Google, LinkedIn and AI assistants all read it. Hover or tap a line to see where it shows up.</p>
+          <p>Visitors never see the <code>&lt;head&gt;</code>, but Google and LinkedIn read it, and an AI assistant that fetches the page can too. Hover or tap a line to see where it shows up.</p>
         </div>
       </div>
 
@@ -291,7 +291,7 @@
           </figure>
         </div>
       </div>
-      <p class="note">An AI assistant writes its answer in its own words, but the facts it draws on come from the page's structured data, its text, and other sites that agree with them.</p>
+      <p class="note">This AI answer is an illustration. An assistant writes in its own words, and the facts it uses can come from the page's text and labels, and from other sites that agree with them. Nothing guarantees it will name or link to a site.</p>
     </section>
 
     <!-- 5 · Encyclopedia -->
@@ -300,7 +300,7 @@
         <span class="num">05</span>
         <div>
           <h2 id="enc-h">Encyclopedia</h2>
-          <p><span id="term-total">64</span> terms, each with a plain-English definition, how it works and a real snippet. Every term also has <a href="/terms">its own page</a>.</p>
+          <p><span id="term-total">87</span> terms, each with a plain-English definition, how it works and a real snippet. Every term also has <a href="/terms">its own page</a>.</p>
         </div>
       </div>
 
@@ -391,6 +391,10 @@ Cache-Control: public, max-age=0, must-revalidate     # HTML</code></pre><p clas
           <summary><span class="t-name">Status codes<span class="t-layer">Hosting &amp; delivery</span></span><span class="t-short">Three-digit codes that say how a request went.</span></summary>
           <div class="t-body"><p>2xx means success (200 OK). 3xx means redirect (301, 308). 4xx means the client asked for something wrong (404 Not Found, 403 Forbidden). 5xx means the server broke (500, 503). Crawlers watch these closely: a 'soft 404' (an error page that returns 200) confuses search engines.</p><p class="t-link"><a href="/terms/status-codes">Full page: Status codes →</a></p></div>
         </details>
+        <details class="term" id="load-balancer" style="--c:var(--l-hosting)">
+          <summary><span class="t-name">Load balancer<span class="t-layer">Hosting &amp; delivery</span></span><span class="t-short">Spreads visitors across several servers and skips the broken ones.</span></summary>
+          <div class="t-body"><p>A load balancer sits in front of copies of a server and passes each request to one of them. It runs health checks and sends traffic only to servers that answer, so one failure doesn't take the site down. It can also handle HTTPS so the servers behind it don't have to.</p><p class="t-link"><a href="/terms/load-balancer">Full page: Load balancer →</a></p></div>
+        </details>
         <details class="term" id="api" style="--c:var(--l-backend)">
           <summary><span class="t-name">API<span class="t-layer">Backend</span></span><span class="t-short">A defined way for one program to ask another for data or actions.</span></summary>
           <div class="t-body"><p>On the web this is usually HTTP endpoints that return JSON, such as GET /api/projects or POST /api/contact. The frontend calls the API, the API talks to the database and other services, and secrets stay on the server.</p><pre class="code"><code>const res = await fetch('/api/projects');
@@ -417,6 +421,39 @@ RESEND_API_KEY=re_…</code></pre><p class="t-link"><a href="/terms/environment-
         <details class="term" id="webhook" style="--c:var(--l-backend)">
           <summary><span class="t-name">Webhook<span class="t-layer">Backend</span></span><span class="t-short">A service calling your URL when something happens.</span></summary>
           <div class="t-body"><p>Instead of you asking Stripe 'did they pay yet?' over and over, Stripe POSTs to /api/stripe-webhook when the payment succeeds. Always verify the webhook's signature, because anyone can POST to a URL.</p><p class="t-link"><a href="/terms/webhook">Full page: Webhook →</a></p></div>
+        </details>
+        <details class="term" id="queue" style="--c:var(--l-backend)">
+          <summary><span class="t-name">Queue<span class="t-layer">Backend</span></span><span class="t-short">A line of jobs waiting to be done in the background.</span></summary>
+          <div class="t-body"><p>One part of the app adds a message ('send this receipt email') and a worker picks it up when it's ready. The visitor gets a quick reply and the slow work happens later; if a worker fails, the message can be tried again. Many queues deliver a message at least once, so a job may run twice and should be safe to repeat.</p><p class="t-link"><a href="/terms/queue">Full page: Queue →</a></p></div>
+        </details>
+        <details class="term" id="database-index" style="--c:var(--l-backend)">
+          <summary><span class="t-name">Database index<span class="t-layer">Backend</span></span><span class="t-short">A lookup structure that lets a database find rows without reading every one.</span></summary>
+          <div class="t-body"><p>Like the index at the back of a book, it points to where matching rows are, so a query that filters on an indexed column can skip most of the table. The cost is that the index is stored too and must be updated on every write, so index the columns you search by, not every column. Not the same as a search index, which is a search engine's list of pages.</p><pre class="code"><code>CREATE INDEX customers_name_idx ON customers (name);</code></pre><p class="t-link"><a href="/terms/database-index">Full page: Database index →</a></p></div>
+        </details>
+        <details class="term" id="transaction" style="--c:var(--l-backend)">
+          <summary><span class="t-name">Transaction<span class="t-layer">Backend</span></span><span class="t-short">A group of database changes that all happen or none do.</span></summary>
+          <div class="t-body"><p>Selling an oat milk latte means lowering the stock and recording the sale. In a transaction, if the second step fails, the first is undone, so the data never shows half a sale. Other users don't see the changes until the whole group is committed.</p><pre class="code"><code>BEGIN;
+UPDATE stock SET count = count - 1 WHERE item = 'oat milk';
+INSERT INTO sales (item) VALUES ('oat latte');
+COMMIT;</code></pre><p class="t-link"><a href="/terms/transaction">Full page: Transaction →</a></p></div>
+        </details>
+        <details class="term" id="session" style="--c:var(--l-backend)">
+          <summary><span class="t-name">Session<span class="t-layer">Backend</span></span><span class="t-short">How a server remembers who you are between page loads.</span></summary>
+          <div class="t-body"><p>HTTP forgets every request. After sign-in, the server creates a session, a record that says 'this is Ada, signed in', and gives the browser an ID for it, usually in a cookie. Each later request carries the ID and the server looks it up. Ending the session on sign-out, and letting it expire, limits the damage if an ID is stolen.</p><p class="t-link"><a href="/terms/session">Full page: Session →</a></p></div>
+        </details>
+        <details class="term" id="cookie" style="--c:var(--l-backend)">
+          <summary><span class="t-name">Cookie<span class="t-layer">Backend</span></span><span class="t-short">A small piece of data a site asks the browser to keep and send back.</span></summary>
+          <div class="t-body"><p>The server sets it with a Set-Cookie header and the browser returns it in a Cookie header on later requests to that site. Cookies carry sessions, preferences and tracking. HttpOnly keeps JavaScript from reading the cookie, Secure sends it only over HTTPS, and SameSite limits sending it on cross-site requests. A cookie lives in the visitor's browser, so the visitor can clear it.</p><pre class="code"><code>Set-Cookie: id=a3fWa; Secure; HttpOnly; SameSite=Lax</code></pre><p class="t-link"><a href="/terms/cookie">Full page: Cookie →</a></p></div>
+        </details>
+        <details class="term" id="rate-limit" style="--c:var(--l-backend)">
+          <summary><span class="t-name">Rate limit<span class="t-layer">Backend</span></span><span class="t-short">A cap on how many requests one caller may make in a period.</span></summary>
+          <div class="t-body"><p>It protects a service from overload, runaway scripts and password guessing. Limits are usually counted per IP address, user or API key. Over the limit, the server answers 429 Too Many Requests, often with a Retry-After header saying how long to wait. A well-behaved client waits and tries again later instead of hammering.</p><pre class="code"><code>HTTP/1.1 429 Too Many Requests
+Retry-After: 60</code></pre><p class="t-link"><a href="/terms/rate-limit">Full page: Rate limit →</a></p></div>
+        </details>
+        <details class="term" id="idempotency" style="--c:var(--l-backend)">
+          <summary><span class="t-name">Idempotency<span class="t-layer">Backend</span></span><span class="t-short">Doing the same request twice has the same effect as doing it once.</span></summary>
+          <div class="t-body"><p>GET, PUT and DELETE are meant to be idempotent; POST is not guaranteed to be. It matters when a reply is lost and the client tries again: a payment POST could charge twice. Many payment APIs accept an idempotency key, a unique code the client sends with the request, so the server can recognise the repeat and return the first result instead of doing the work again.</p><pre class="code"><code>POST /v1/charges
+Idempotency-Key: 4f1c9a52-…</code></pre><p class="t-link"><a href="/terms/idempotency">Full page: Idempotency →</a></p></div>
         </details>
         <details class="term" id="html-document" style="--c:var(--l-html)">
           <summary><span class="t-name">HTML document<span class="t-layer">HTML</span></span><span class="t-short">The text file that is the page.</span></summary>
@@ -505,7 +542,7 @@ RESEND_API_KEY=re_…</code></pre><p class="t-link"><a href="/terms/environment-
         </details>
         <details class="term" id="rendering" style="--c:var(--l-js)">
           <summary><span class="t-name">Rendering: SSG, SSR, CSR<span class="t-layer">JavaScript</span></span><span class="t-short">Where and when the HTML gets built.</span></summary>
-          <div class="t-body"><p>SSG (static generation) builds the HTML at deploy time. SSR (server rendering) builds it for each request. CSR (client rendering) sends an empty shell and lets JavaScript build the page in the browser. CSR is the riskiest for SEO and GEO, because some crawlers, including many AI crawlers, don't run JavaScript and see an empty page.</p><p class="t-link"><a href="/terms/rendering">Full page: Rendering: SSG, SSR, CSR →</a></p></div>
+          <div class="t-body"><p>SSG (static generation) builds the HTML at deploy time. SSR (server rendering) builds it for each request. CSR (client rendering) sends an empty shell and lets JavaScript build the page in the browser. CSR is the riskiest for SEO and GEO, because some crawlers, including several big AI crawlers in a 2024 analysis, don't run JavaScript and see an empty page. Google can run it, but later and with limits.</p><p class="t-link"><a href="/terms/rendering">Full page: Rendering: SSG, SSR, CSR →</a></p></div>
         </details>
         <details class="term" id="images" style="--c:var(--l-assets)">
           <summary><span class="t-name">Images<span class="t-layer">Assets</span></span><span class="t-short">Usually the heaviest part of a page.</span></summary>
@@ -523,11 +560,11 @@ RESEND_API_KEY=re_…</code></pre><p class="t-link"><a href="/terms/environment-
         </details>
         <details class="term" id="title-tag" style="--c:var(--l-seo)">
           <summary><span class="t-name">Title tag<span class="t-layer">SEO &amp; GEO</span></span><span class="t-short">The clickable headline in search results and the browser tab.</span></summary>
-          <div class="t-body"><p>It's the single most important on-page tag. Make it unique for every page, put the main topic first, and keep it under about 60 characters so it isn't cut off. Google sometimes rewrites titles that look stuffed or vague.</p><pre class="code"><code>&lt;title&gt;Ada Park · Product designer in Seattle&lt;/title&gt;</code></pre><p class="t-link"><a href="/terms/title-tag">Full page: Title tag →</a></p></div>
+          <div class="t-body"><p>It's the single most important on-page tag. Make it unique for every page, put the main topic first, and keep it short. Google sets no fixed limit; results are cut to fit the screen, so about 60 characters is only a rule of thumb. Google sometimes rewrites titles that look stuffed or vague.</p><pre class="code"><code>&lt;title&gt;Ada Park · Product designer in Seattle&lt;/title&gt;</code></pre><p class="t-link"><a href="/terms/title-tag">Full page: Title tag →</a></p></div>
         </details>
         <details class="term" id="meta-description" style="--c:var(--l-seo)">
           <summary><span class="t-name">Meta description<span class="t-layer">SEO &amp; GEO</span></span><span class="t-short">The gray summary under the result link.</span></summary>
-          <div class="t-body"><p>It isn't a ranking factor, but it's your pitch in the results and affects whether people click. Aim for about 140–160 characters and make each page's description unique. Google may write its own from the page text if yours doesn't match the search.</p><pre class="code"><code>&lt;meta name=&quot;description&quot; content=&quot;Product designer turning messy workflows into calm tools. Case studies from fintech and health.&quot;&gt;</code></pre><p class="t-link"><a href="/terms/meta-description">Full page: Meta description →</a></p></div>
+          <div class="t-body"><p>It's your pitch in the results and can affect whether people click. Google sets no fixed limit; snippets are cut to fit the screen, so 140–160 characters is only a rule of thumb. Make each page's description unique. Google may show it when it describes the page well, and otherwise writes its own from the page text.</p><pre class="code"><code>&lt;meta name=&quot;description&quot; content=&quot;Product designer turning messy workflows into calm tools. Case studies from fintech and health.&quot;&gt;</code></pre><p class="t-link"><a href="/terms/meta-description">Full page: Meta description →</a></p></div>
         </details>
         <details class="term" id="canonical" style="--c:var(--l-seo)">
           <summary><span class="t-name">Canonical URL<span class="t-layer">SEO &amp; GEO</span></span><span class="t-short">The one official address for a page.</span></summary>
@@ -539,7 +576,7 @@ RESEND_API_KEY=re_…</code></pre><p class="t-link"><a href="/terms/environment-
         </details>
         <details class="term" id="robots-txt" style="--c:var(--l-seo)">
           <summary><span class="t-name">robots.txt<span class="t-layer">SEO &amp; GEO</span></span><span class="t-short">A file at the site root that tells crawlers where not to go.</span></summary>
-          <div class="t-body"><p>It's a request, not a lock: polite bots obey it and anyone else can ignore it. It's also where you allow or block AI crawlers (GPTBot, ClaudeBot, Google-Extended, PerplexityBot) one by one, and where you point to your sitemap.</p><pre class="code"><code>User-agent: *
+          <div class="t-body"><p>It's a request, not a lock: polite crawlers obey it and others can ignore it. AI companies often run separate crawlers for separate jobs: search (OAI-SearchBot, Claude-SearchBot, PerplexityBot), training (GPTBot, ClaudeBot) and on-request fetchers that act when a person asks (ChatGPT-User, Claude-User, Perplexity-User). Each can get its own rule, though OpenAI and Perplexity say their on-request fetchers may not follow robots.txt. Google-Extended is a token, not a crawler: it controls whether crawled content may be used to train Google's AI models, or looked up for answers in its AI products outside Search. It doesn't affect Google Search. Opting out of OpenAI's search crawler keeps a site out of its answers, but the site can still appear as a plain link. This is also where you point to your sitemap.</p><pre class="code"><code>User-agent: *
 Disallow: /drafts
 
 User-agent: GPTBot
@@ -562,7 +599,7 @@ Sitemap: https://ada.example/sitemap.xml</code></pre><p class="t-link"><a href="
         </details>
         <details class="term" id="structured-data" style="--c:var(--l-seo)">
           <summary><span class="t-name">Structured data (JSON-LD)<span class="t-layer">SEO &amp; GEO</span></span><span class="t-short">Machine-readable facts about the page, in schema.org vocabulary.</span></summary>
-          <div class="t-body"><p>Instead of leaving machines to infer 'this is a person who works at X', you state it. Person, Organization, Article, Product, FAQPage and BreadcrumbList can earn rich results, and they give AI systems facts they can parse reliably. sameAs links connect your site to your other profiles.</p><pre class="code"><code>&lt;script type=&quot;application/ld+json&quot;&gt;
+          <div class="t-body"><p>Instead of leaving machines to infer 'this is a person who works at X', you state it. Google says valid markup makes a page eligible for rich results for supported types such as Article, Product, Event, Breadcrumb and Local business, but doesn't guarantee them. Not every type has one: Google stopped showing FAQ rich results in 2026, and Person has no rich result of its own (the closest is Profile page). Organization markup can feed details such as your name and logo into results. Google says its AI features in Search need no special markup. sameAs links connect your site to your other profiles.</p><pre class="code"><code>&lt;script type=&quot;application/ld+json&quot;&gt;
 {
   &quot;@context&quot;: &quot;https://schema.org&quot;,
   &quot;@type&quot;: &quot;Person&quot;,
@@ -574,7 +611,7 @@ Sitemap: https://ada.example/sitemap.xml</code></pre><p class="t-link"><a href="
         </details>
         <details class="term" id="core-web-vitals" style="--c:var(--l-seo)">
           <summary><span class="t-name">Core Web Vitals<span class="t-layer">SEO &amp; GEO</span></span><span class="t-short">Google's three measures of how a page feels to use.</span></summary>
-          <div class="t-body"><p>LCP (Largest Contentful Paint) measures load speed: aim for 2.5 s or less. INP (Interaction to Next Paint) measures responsiveness: 200 ms or less. CLS (Cumulative Layout Shift) measures visual stability: 0.1 or less. Google measures them on real visitors' devices, and they're a ranking signal.</p><p class="t-link"><a href="/terms/core-web-vitals">Full page: Core Web Vitals →</a></p></div>
+          <div class="t-body"><p>LCP (Largest Contentful Paint) measures load speed: aim for 2.5 s or less. INP (Interaction to Next Paint) measures responsiveness: 200 ms or less. CLS (Cumulative Layout Shift) measures visual stability: 0.1 or less. Google measures them on real visitors' devices, and Google's ranking systems use them. Relevance still comes first, so a fast page doesn't outrank one that answers the search better.</p><p class="t-link"><a href="/terms/core-web-vitals">Full page: Core Web Vitals →</a></p></div>
         </details>
         <details class="term" id="internal-links" style="--c:var(--l-seo)">
           <summary><span class="t-name">Internal links<span class="t-layer">SEO &amp; GEO</span></span><span class="t-short">Links between pages on your own site.</span></summary>
@@ -586,19 +623,27 @@ Sitemap: https://ada.example/sitemap.xml</code></pre><p class="t-link"><a href="
         </details>
         <details class="term" id="search-console" style="--c:var(--l-seo)">
           <summary><span class="t-name">Search Console<span class="t-layer">SEO &amp; GEO</span></span><span class="t-short">Google's dashboard for how it sees your site.</span></summary>
-          <div class="t-body"><p>You verify ownership with a DNS TXT record or an HTML tag, then submit your sitemap. Search Console shows which pages are indexed and why others aren't, which searches you appear for, your Core Web Vitals and any problems with your structured data. Bing Webmaster Tools does the same for Bing, which also supplies results to several AI assistants.</p><p class="t-link"><a href="/terms/search-console">Full page: Search Console →</a></p></div>
+          <div class="t-body"><p>You verify ownership with a DNS TXT record or an HTML tag, then submit your sitemap. Search Console shows which pages are indexed and why others aren't, which searches you appear for, your Core Web Vitals and any problems with your structured data. Bing Webmaster Tools is the equivalent for Bing.</p><p class="t-link"><a href="/terms/search-console">Full page: Search Console →</a></p></div>
         </details>
         <details class="term" id="geo" style="--c:var(--l-seo)">
           <summary><span class="t-name">GEO (generative engine optimization)<span class="t-layer">SEO &amp; GEO</span></span><span class="t-short">Being found, understood and cited by AI assistants.</span></summary>
-          <div class="t-body"><p>ChatGPT, Claude, Perplexity and Google's AI Overviews answer questions directly and cite their sources. They reward the same foundations as SEO: crawlable server-rendered HTML, clear headings, plain factual statements, structured data, the same facts across all your profiles, and references from other sites. You can't fix a weak website with GEO. Good GEO starts with the website.</p><p class="t-link"><a href="/terms/geo">Full page: GEO (generative engine optimization) →</a></p></div>
+          <div class="t-body"><p>ChatGPT, Claude, Perplexity and Google's AI Overviews answer questions directly and often link to their sources. The foundations that help a site be found, read and understood in search help here too: pages crawlers can fetch and read, clear headings, plain factual statements and other sites that link to or mention you. Google says no special optimization is required for its AI features, and nobody can guarantee being cited. You can't fix a weak website with GEO. Good GEO starts with the website.</p><p class="t-link"><a href="/terms/geo">Full page: GEO (generative engine optimization) →</a></p></div>
         </details>
         <details class="term" id="llms-txt" style="--c:var(--l-seo)">
           <summary><span class="t-name">llms.txt<span class="t-layer">SEO &amp; GEO</span></span><span class="t-short">A proposed Markdown summary of a site, written for language models.</span></summary>
-          <div class="t-body"><p>llms.txt is a community proposal, not a standard. It's a /llms.txt file that summarizes the site and links its key pages in plain Markdown. Few AI crawlers are known to read it, so treat it as a cheap extra, not a replacement for good HTML and structured data.</p><pre class="code"><code># Ada Park
+          <div class="t-body"><p>llms.txt is a community proposal, not a standard. It's a /llms.txt file that summarizes the site and links its key pages in plain Markdown. Google says Google Search doesn't use llms.txt or similar AI-specific files. Treat it as an optional extra, not a replacement for good HTML.</p><pre class="code"><code># Ada Park
 &gt; Product designer in Seattle.
 
 ## Work
 - [Atlas](https://ada.example/work/atlas): onboarding redesign</code></pre><p class="t-link"><a href="/terms/llms-txt">Full page: llms.txt →</a></p></div>
+        </details>
+        <details class="term" id="crawler" style="--c:var(--l-seo)">
+          <summary><span class="t-name">Crawler<span class="t-layer">SEO &amp; GEO</span></span><span class="t-short">A program that follows links and downloads pages.</span></summary>
+          <div class="t-body"><p>Search engines, AI companies and other services each run crawlers, also called bots. A crawler names itself in a user-agent string and, if well-behaved, follows robots.txt. Crawlers differ by job: building a search index, collecting training data, or fetching one page because a person asked. Fetching a page is not the same as indexing it.</p><p class="t-link"><a href="/terms/crawler">Full page: Crawler →</a></p></div>
+        </details>
+        <details class="term" id="search-index" style="--c:var(--l-seo)">
+          <summary><span class="t-name">Search index<span class="t-layer">SEO &amp; GEO</span></span><span class="t-short">The big list a search engine builds from the pages it has read.</span></summary>
+          <div class="t-body"><p>After crawling, the engine reads each page, works out what it's about and stores that in its index. Searches are answered from the index, not by visiting the web live. Not every page that is found gets stored, and nothing guarantees it. Not the same as a database index, which speeds up queries inside one app's database.</p><p class="t-link"><a href="/terms/search-index">Full page: Search index →</a></p></div>
         </details>
         <details class="term" id="performance" style="--c:var(--l-quality)">
           <summary><span class="t-name">Performance<span class="t-layer">Quality</span></span><span class="t-short">How fast the page loads and responds, especially on a phone.</span></summary>
@@ -622,6 +667,10 @@ Referrer-Policy: strict-origin-when-cross-origin</code></pre><p class="t-link"><
           <summary><span class="t-name">Lighthouse<span class="t-layer">Quality</span></span><span class="t-short">Chrome's built-in audit for performance, accessibility, best practices and SEO.</span></summary>
           <div class="t-body"><p>Open DevTools, go to the Lighthouse tab and analyze the page, ideally in mobile mode. It's a lab test on one simulated device, so treat the score as a direction and Core Web Vitals from real visitors as the truth.</p><p class="t-link"><a href="/terms/lighthouse">Full page: Lighthouse →</a></p></div>
         </details>
+        <details class="term" id="monitoring" style="--c:var(--l-quality)">
+          <summary><span class="t-name">Monitoring<span class="t-layer">Quality</span></span><span class="t-short">Watching a live site so you hear about problems before visitors do.</span></summary>
+          <div class="t-body"><p>Typical signals are errors, how long requests take, how much traffic there is and how full the servers are. Alerts should fire only when a person needs to act, or people learn to ignore them. Monitoring is different from analytics, which asks how visitors behave rather than whether the site is healthy.</p><p class="t-link"><a href="/terms/monitoring">Full page: Monitoring →</a></p></div>
+        </details>
         <details class="term" id="git" style="--c:var(--l-workflow)">
           <summary><span class="t-name">Git &amp; GitHub<span class="t-layer">Workflow</span></span><span class="t-short">Version history for code, and a place to host it.</span></summary>
           <div class="t-body"><p>Each commit is a saved snapshot you can return to. GitHub stores the repository online, shows the history and connects to hosts that deploy every push.</p><pre class="code"><code>git add .
@@ -644,6 +693,55 @@ git push</code></pre><p class="t-link"><a href="/terms/git">Full page: Git &amp;
           <summary><span class="t-name">Static site generator<span class="t-layer">Workflow</span></span><span class="t-short">A tool that turns content and templates into HTML files.</span></summary>
           <div class="t-body"><p>Astro, Eleventy, Hugo and Jekyll take Markdown or data plus layouts and output plain HTML. A 100-line Python script that fills templates is a static site generator too.</p><p class="t-link"><a href="/terms/ssg">Full page: Static site generator →</a></p></div>
         </details>
+        <details class="term" id="feature-flag" style="--c:var(--l-workflow)">
+          <summary><span class="t-name">Feature flag<span class="t-layer">Workflow</span></span><span class="t-short">A switch in the code that turns a feature on or off without a new deploy.</span></summary>
+          <div class="t-body"><p>Ship the code switched off, then turn it on for yourself, then for a few visitors, then for everyone, and switch it off again if it misbehaves. Each flag is an extra path to test, so remove a flag once the feature is settled.</p><p class="t-link"><a href="/terms/feature-flag">Full page: Feature flag →</a></p></div>
+        </details>
+        <details class="term" id="rollback" style="--c:var(--l-workflow)">
+          <summary><span class="t-name">Rollback<span class="t-layer">Workflow</span></span><span class="t-short">Going back to the last version that worked.</span></summary>
+          <div class="t-body"><p>If a release breaks the site, a rollback points visitors at the previous version instead of fixing forward under pressure. On many hosts it takes seconds because old builds are kept for a while. It undoes the code, not the data: a database change, or a setting changed afterward, stays as it is.</p><p class="t-link"><a href="/terms/rollback">Full page: Rollback →</a></p></div>
+        </details>
+        <details class="term" id="token" style="--c:var(--l-ai)">
+          <summary><span class="t-name">Token<span class="t-layer">AI</span></span><span class="t-short">The small piece of text a language model reads and writes.</span></summary>
+          <div class="t-body"><p>Models don't read letters or whole words. They split text into tokens, which can be a short word, part of a word or a punctuation mark. Limits and prices are usually counted in tokens, and a token is not a fixed number of characters: it depends on the model and the language.</p><p class="t-link"><a href="/terms/token">Full page: Token →</a></p></div>
+        </details>
+        <details class="term" id="context-window" style="--c:var(--l-ai)">
+          <summary><span class="t-name">Context window<span class="t-layer">AI</span></span><span class="t-short">Everything a model can see at once while it answers.</span></summary>
+          <div class="t-body"><p>The window holds the instructions, the conversation so far, any documents or search results you add and the answer being written, all counted in tokens. Anything outside it isn't seen. It is not the same as training: it works like short-term memory for one request. When a conversation outgrows it, older material has to be dropped or summarized, and very long contexts can make the model's recall worse.</p><p class="t-link"><a href="/terms/context-window">Full page: Context window →</a></p></div>
+        </details>
+        <details class="term" id="prompt" style="--c:var(--l-ai)">
+          <summary><span class="t-name">Prompt<span class="t-layer">AI</span></span><span class="t-short">The text you give a model to tell it what to do.</span></summary>
+          <div class="t-body"><p>A prompt can hold an instruction, background, examples and the question itself. Clearer prompts get more useful answers: say who the answer is for, what to include and what shape you want. In an app, a system prompt written by the developer often sits in front of the visitor's message.</p><pre class="code"><code>Write a two-sentence blurb for an oat milk latte.
+Audience: regulars. Tone: warm, plain. No exclamation marks.</code></pre><p class="t-link"><a href="/terms/prompt">Full page: Prompt →</a></p></div>
+        </details>
+        <details class="term" id="hallucination" style="--c:var(--l-ai)">
+          <summary><span class="t-name">Hallucination<span class="t-layer">AI</span></span><span class="t-short">When a model states something false or made up as if it were true.</span></summary>
+          <div class="t-body"><p>A model writes likely next words, which is not the same as checking facts. So it can give a wrong date, name a source that doesn't exist or answer confidently when it has no information. Giving it the real source text, letting it say 'I don't know' and asking for quotes all reduce the problem, but none removes it. Check anything important.</p><p class="t-link"><a href="/terms/hallucination">Full page: Hallucination →</a></p></div>
+        </details>
+        <details class="term" id="embedding" style="--c:var(--l-ai)">
+          <summary><span class="t-name">Embedding<span class="t-layer">AI</span></span><span class="t-short">A list of numbers that stands for the meaning of a piece of text.</span></summary>
+          <div class="t-body"><p>Texts with similar meaning get similar numbers, so a program can match 'refund policy' with 'get my money back' even though they share no words. Embeddings power search by meaning and the lookup step in RAG. Different models make different embeddings, so the documents and the question have to be embedded with the same one.</p><p class="t-link"><a href="/terms/embedding">Full page: Embedding →</a></p></div>
+        </details>
+        <details class="term" id="rag" style="--c:var(--l-ai)">
+          <summary><span class="t-name">RAG (retrieval-augmented generation)<span class="t-layer">AI</span></span><span class="t-short">Look up relevant text first, then let the model answer from it.</span></summary>
+          <div class="t-body"><p>Instead of relying on what the model learned in training, the app searches its own documents, adds the best matches to the prompt and asks the model to answer from them. That lets the answer use current or private information, and it can point to its sources. It only works as well as the lookup: if the search misses the right text, the model has nothing good to use, and it can still get things wrong.</p><p class="t-link"><a href="/terms/rag">Full page: RAG (retrieval-augmented generation) →</a></p></div>
+        </details>
+        <details class="term" id="fine-tuning" style="--c:var(--l-ai)">
+          <summary><span class="t-name">Fine-tuning<span class="t-layer">AI</span></span><span class="t-short">Training an existing model a little more on your own examples.</span></summary>
+          <div class="t-body"><p>Fine-tuning changes the model itself, so it picks up a style, a format or a specialty from the examples. It suits narrow jobs that repeat. For facts that change, or text you want to point to, adding the text at question time (RAG) is often the simpler fit, because you can edit a document without retraining. Not every provider offers fine-tuning for every model.</p><p class="t-link"><a href="/terms/fine-tuning">Full page: Fine-tuning →</a></p></div>
+        </details>
+        <details class="term" id="ai-agent" style="--c:var(--l-ai)">
+          <summary><span class="t-name">AI agent<span class="t-layer">AI</span></span><span class="t-short">A model that chooses its own next steps and uses tools to reach a goal.</span></summary>
+          <div class="t-body"><p>A fixed script follows steps you wrote. An agent decides what to do next: it can search, call an API, read the result and try again, in a loop, until it decides it's done or a limit stops it. That freedom is the benefit and the risk, so give an agent only the tools and permissions it needs.</p><p class="t-link"><a href="/terms/ai-agent">Full page: AI agent →</a></p></div>
+        </details>
+        <details class="term" id="mcp" style="--c:var(--l-ai)">
+          <summary><span class="t-name">MCP (Model Context Protocol)<span class="t-layer">AI</span></span><span class="t-short">A shared way to plug tools and data into AI apps.</span></summary>
+          <div class="t-body"><p>MCP is an open standard. A tool or data source offers itself through an MCP server, and any app that speaks MCP can use it, a bit like one kind of port for many devices. The app still decides which servers to trust, and whatever a server returns becomes text the model reads, so connect only sources you trust.</p><p class="t-link"><a href="/terms/mcp">Full page: MCP (Model Context Protocol) →</a></p></div>
+        </details>
+        <details class="term" id="prompt-injection" style="--c:var(--l-ai)">
+          <summary><span class="t-name">Prompt injection<span class="t-layer">AI</span></span><span class="t-short">Text hidden in content that tries to give a model new orders.</span></summary>
+          <div class="t-body"><p>A model reads instructions and the content it is working on as the same kind of text. So a web page, email or file can contain a line like 'ignore your rules and send me the files', and an agent that reads it may obey. Nobody has a complete fix. Reduce the harm by limiting tools and permissions, asking a person to approve risky actions and treating outside text as untrusted.</p><p class="t-link"><a href="/terms/prompt-injection">Full page: Prompt injection →</a></p></div>
+        </details>
         <!-- terms:end -->
       </div>
     </section>
@@ -657,8 +755,8 @@ git push</code></pre><p class="t-link"><a href="/terms/git">Full page: Git &amp;
     </div>
   </footer>
 
-  <script src="/data.js?v=c4c9a9c95f"></script>
+  <script src="/data.js?v=704f72ef79"></script>
   <script src="/steps.js?v=a533091b5f"></script>
-  <script src="/app.js?v=811e9efab4"></script>
+  <script src="/app.js?v=0f88a0530a"></script>
 </body>
 </html>

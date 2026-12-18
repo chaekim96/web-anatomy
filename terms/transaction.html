@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transaction: A group of database changes that all happen or none do · Anatomy of a Website</title>
+  <meta name="description" content="A group of database changes that all happen or none do. Selling an oat milk latte means lowering the stock and recording the sale. In a transaction, if the second step fails, the first is undone, so the data never shows half a sale. Other users don't see the changes until the whole group is…">
+  <meta property="og:title" content="Transaction: A group of database changes that all happen or none do · Anatomy of a Website">
+  <meta property="og:description" content="A group of database changes that all happen or none do. Selling an oat milk latte means lowering the stock and recording the sale. In a transaction, if the second step fails, the first is undone, so the data never shows half a sale. Other users don't see the changes until the whole group is…">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://webanatomy.vercel.app/terms/transaction">
+  <meta property="og:image" content="https://webanatomy.vercel.app/og/transaction.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Transaction: A group of database changes that all happen or none do. Anatomy of a Website, by Chae Kim.">
+  <link rel="canonical" href="https://webanatomy.vercel.app/terms/transaction">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#74bff0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1a2e" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/poppins-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css?v=db19ff06ff">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "name": "Transaction",
+    "description": "A group of database changes that all happen or none do.",
+    "url": "https://webanatomy.vercel.app/terms/transaction",
+    "inDefinedTermSet": {
+      "@type": "DefinedTermSet",
+      "name": "Anatomy of a Website: Encyclopedia",
+      "url": "https://webanatomy.vercel.app/terms"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Chae Kim",
+      "url": "https://chaekim.vercel.app/"
+    },
+    "dateModified": "2026-12-18"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <nav class="wrap nav" aria-label="Sections">
+      <a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28">Anatomy<span>of a website</span></a>
+      <div class="nav-links">
+        <a href="/#start">Start</a>
+        <a href="/#journey">Journey</a>
+        <a href="/#layers">Layers</a>
+        <a href="/terms">All terms</a>
+        <a href="/basics">Simple version</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap tp">
+    <p class="tp-crumb"><a href="/terms">Encyclopedia</a> / <span style="color:var(--l-backend)">Backend</span></p>
+    <h1>Transaction</h1>
+    <p class="lede">A group of database changes that all happen or none do.</p>
+    <div class="tp-body" style="--c:var(--l-backend)">
+      <p>Selling an oat milk latte means lowering the stock and recording the sale. In a transaction, if the second step fails, the first is undone, so the data never shows half a sale. Other users don't see the changes until the whole group is committed.</p>
+      <pre class="code"><code>BEGIN;
+UPDATE stock SET count = count - 1 WHERE item = 'oat milk';
+INSERT INTO sales (item) VALUES ('oat latte');
+COMMIT;</code></pre>
+    </div>
+    <h2>Related terms</h2>
+    <div class="chips"><a class="chip" href="/terms/database"><span class="dot" style="background:var(--l-backend)"></span>Database</a> <a class="chip" href="/terms/database-index"><span class="dot" style="background:var(--l-backend)"></span>Database index</a> <a class="chip" href="/terms/idempotency"><span class="dot" style="background:var(--l-backend)"></span>Idempotency</a></div>
+    <h2>See it in pictures</h2>
+    <p><a href="/databases#db-tx">All or nothing: a transaction</a>, on the <a href="/databases">Databases</a> page.</p>
+    <h2>More in Backend</h2>
+    <p class="tp-layer">Code and data that run on a server instead of in the visitor's browser.</p>
+    <div class="chips"><a class="chip" href="/terms/api"><span class="dot" style="background:var(--l-backend)"></span>API</a> <a class="chip" href="/terms/database"><span class="dot" style="background:var(--l-backend)"></span>Database</a> <a class="chip" href="/terms/auth"><span class="dot" style="background:var(--l-backend)"></span>Authentication</a> <a class="chip" href="/terms/environment-variables"><span class="dot" style="background:var(--l-backend)"></span>Environment variables &amp; secrets</a> <a class="chip" href="/terms/third-party"><span class="dot" style="background:var(--l-backend)"></span>Third-party services</a> <a class="chip" href="/terms/webhook"><span class="dot" style="background:var(--l-backend)"></span>Webhook</a> <a class="chip" href="/terms/queue"><span class="dot" style="background:var(--l-backend)"></span>Queue</a> <a class="chip" href="/terms/database-index"><span class="dot" style="background:var(--l-backend)"></span>Database index</a> <a class="chip" href="/terms/session"><span class="dot" style="background:var(--l-backend)"></span>Session</a> <a class="chip" href="/terms/cookie"><span class="dot" style="background:var(--l-backend)"></span>Cookie</a> <a class="chip" href="/terms/rate-limit"><span class="dot" style="background:var(--l-backend)"></span>Rate limit</a> <a class="chip" href="/terms/idempotency"><span class="dot" style="background:var(--l-backend)"></span>Idempotency</a></div>
+    <p class="tp-back"><a href="/#transaction">Open in the interactive encyclopedia →</a></p>
+  </main>
+
+  <footer class="wrap foot">
+    <div class="foot-in">
+      <a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28">Anatomy<span>of a website</span></a>
+      <nav class="foot-links" aria-label="Footer"><a href="/terms">All terms</a><a href="/basics">Simple version</a><a href="https://github.com/chaekim96/web-anatomy">Source on GitHub</a></nav>
+      <a class="byline" href="https://chaekim.vercel.app/projects/web-anatomy">a Chae Kim build</a>
+    </div>
+  </footer>
+</body>
+</html>

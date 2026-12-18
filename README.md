@@ -16,9 +16,9 @@ An illustrated, growing encyclopedia of how a website works, from the DNS lookup
 ## What's inside
 
 1. **The journey of a request**: an animated diagram that follows one page load through DNS, TLS, the CDN edge, the origin and the database, back to the browser, plus the crawlers that make the same trip.
-2. **The layers**: the stack of a website (network, hosting, backend, HTML, CSS, JS, assets, SEO/GEO, quality, workflow), split into what visitors see and what only machines read.
+2. **The layers**: the stack of a website (network, hosting, backend, HTML, CSS, JS, assets, SEO/GEO, quality, workflow), split into what visitors see and what only machines read. The encyclopedia also has an AI group (tokens, RAG, agents and the like). It isn't a layer of a website, so it is marked `stack: false` in `data.js` and left out of this picture.
 3. **One head, three audiences**: an example `<head>` linked line by line to the search result, the social card and the AI answer it produces.
-4. **Encyclopedia**: 64 terms, each with a plain-English definition, how it works, a real snippet and related terms. It's searchable and filterable, every entry can be deep-linked (`#canonical`), and every term has its own static page ([/terms/canonical](https://webanatomy.vercel.app/terms/canonical), A–Z at [/terms](https://webanatomy.vercel.app/terms)).
+4. **Encyclopedia**: 87 terms, each with a plain-English definition, how it works, a real snippet and related terms. It's searchable and filterable, every entry can be deep-linked (`#canonical`), and every term has its own static page ([/terms/canonical](https://webanatomy.vercel.app/terms/canonical), A–Z at [/terms](https://webanatomy.vercel.app/terms)).
 
 **Simple version** ([/basics](https://webanatomy.vercel.app/basics)): the website explained as a restaurant, what happens when you visit, how Google and AI find you, and a history of the web from 1969 to AI search.
 
@@ -53,8 +53,11 @@ All content lives in [`data.js`](data.js). Add an object to `TERMS`:
 ```js
 { id: "hsts", layer: "quality", term: "HSTS",
   short: "One line.", body: "A few sentences.", code: "optional snippet",
-  related: ["https-tls"] }
+  related: ["https-tls"],
+  pic: "logins-and-security#ls-session" }   // optional: adds "See it in pictures"
 ```
+
+`pic` is optional. It points at one figure in a deep-dive page (`<page-slug>#<figure-id>`); the term page shows a link using that figure's own heading, and the build stops if the page or figure doesn't exist. `layer` must be an id from `LAYERS`. Give a layer `stack: false` to keep it out of the homepage layer picture.
 
 Then run `node scripts/build.mjs`.
 

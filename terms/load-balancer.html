@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Load balancer: Spreads visitors across several servers and skips the broken ones · Anatomy of a Website</title>
+  <meta name="description" content="Spreads visitors across several servers and skips the broken ones. A load balancer sits in front of copies of a server and passes each request to one of them. It runs health checks and sends traffic only to servers that answer, so one failure doesn't take the site down. It can also handle HTTPS so…">
+  <meta property="og:title" content="Load balancer: Spreads visitors across several servers and skips the broken ones · Anatomy of a Website">
+  <meta property="og:description" content="Spreads visitors across several servers and skips the broken ones. A load balancer sits in front of copies of a server and passes each request to one of them. It runs health checks and sends traffic only to servers that answer, so one failure doesn't take the site down. It can also handle HTTPS so…">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://webanatomy.vercel.app/terms/load-balancer">
+  <meta property="og:image" content="https://webanatomy.vercel.app/og/load-balancer.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Load balancer: Spreads visitors across several servers and skips the broken ones. Anatomy of a Website, by Chae Kim.">
+  <link rel="canonical" href="https://webanatomy.vercel.app/terms/load-balancer">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#74bff0" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0f1a2e" media="(prefers-color-scheme: dark)">
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="preload" href="/fonts/poppins-regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/style.css?v=db19ff06ff">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "name": "Load balancer",
+    "description": "Spreads visitors across several servers and skips the broken ones.",
+    "url": "https://webanatomy.vercel.app/terms/load-balancer",
+    "inDefinedTermSet": {
+      "@type": "DefinedTermSet",
+      "name": "Anatomy of a Website: Encyclopedia",
+      "url": "https://webanatomy.vercel.app/terms"
+    },
+    "author": {
+      "@type": "Person",
+      "name": "Chae Kim",
+      "url": "https://chaekim.vercel.app/"
+    },
+    "dateModified": "2026-12-18"
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="top">
+    <nav class="wrap nav" aria-label="Sections">
+      <a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28">Anatomy<span>of a website</span></a>
+      <div class="nav-links">
+        <a href="/#start">Start</a>
+        <a href="/#journey">Journey</a>
+        <a href="/#layers">Layers</a>
+        <a href="/terms">All terms</a>
+        <a href="/basics">Simple version</a>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap tp">
+    <p class="tp-crumb"><a href="/terms">Encyclopedia</a> / <span style="color:var(--l-hosting)">Hosting &amp; delivery</span></p>
+    <h1>Load balancer</h1>
+    <p class="lede">Spreads visitors across several servers and skips the broken ones.</p>
+    <div class="tp-body" style="--c:var(--l-hosting)">
+      <p>A load balancer sits in front of copies of a server and passes each request to one of them. It runs health checks and sends traffic only to servers that answer, so one failure doesn't take the site down. It can also handle HTTPS so the servers behind it don't have to.</p>
+    </div>
+    <h2>Related terms</h2>
+    <div class="chips"><a class="chip" href="/terms/web-server"><span class="dot" style="background:var(--l-hosting)"></span>Web server / host</a> <a class="chip" href="/terms/caching"><span class="dot" style="background:var(--l-hosting)"></span>Caching</a> <a class="chip" href="/terms/https-tls"><span class="dot" style="background:var(--l-network)"></span>HTTPS &amp; TLS</a> <a class="chip" href="/terms/monitoring"><span class="dot" style="background:var(--l-quality)"></span>Monitoring</a></div>
+    <h2>See it in pictures</h2>
+    <p><a href="/systems-design#sy-more">More servers: share the visitors</a>, on the <a href="/systems-design">Systems design</a> page.</p>
+    <h2>More in Hosting &amp; delivery</h2>
+    <p class="tp-layer">Where the files live and how they reach a visitor quickly.</p>
+    <div class="chips"><a class="chip" href="/terms/web-server"><span class="dot" style="background:var(--l-hosting)"></span>Web server / host</a> <a class="chip" href="/terms/cdn"><span class="dot" style="background:var(--l-hosting)"></span>CDN</a> <a class="chip" href="/terms/edge"><span class="dot" style="background:var(--l-hosting)"></span>Edge</a> <a class="chip" href="/terms/static-site"><span class="dot" style="background:var(--l-hosting)"></span>Static site</a> <a class="chip" href="/terms/dynamic-site"><span class="dot" style="background:var(--l-hosting)"></span>Dynamic site</a> <a class="chip" href="/terms/caching"><span class="dot" style="background:var(--l-hosting)"></span>Caching</a> <a class="chip" href="/terms/serverless"><span class="dot" style="background:var(--l-hosting)"></span>Serverless function</a> <a class="chip" href="/terms/redirect"><span class="dot" style="background:var(--l-hosting)"></span>Redirect</a> <a class="chip" href="/terms/status-codes"><span class="dot" style="background:var(--l-hosting)"></span>Status codes</a></div>
+    <p class="tp-back"><a href="/#load-balancer">Open in the interactive encyclopedia →</a></p>
+  </main>
+
+  <footer class="wrap foot">
+    <div class="foot-in">
+      <a class="brand" href="/"><img src="/favicon.svg" alt="" width="28" height="28">Anatomy<span>of a website</span></a>
+      <nav class="foot-links" aria-label="Footer"><a href="/terms">All terms</a><a href="/basics">Simple version</a><a href="https://github.com/chaekim96/web-anatomy">Source on GitHub</a></nav>
+      <a class="byline" href="https://chaekim.vercel.app/projects/web-anatomy">a Chae Kim build</a>
+    </div>
+  </footer>
+</body>
+</html>

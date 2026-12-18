@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://webanatomy.vercel.app/</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/basics</loc><lastmod>2026-11-07</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/basics</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/testing-launching-and-monitoring</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/search-and-ai-answers</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/api-calls</loc><lastmod>2026-12-18</lastmod></url>
@@ -12,7 +12,7 @@
   <url><loc>https://webanatomy.vercel.app/how-ai-models-work</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/prompting</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/agents</loc><lastmod>2026-12-18</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/url</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/domain-name</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/registrar</loc><lastmod>2026-10-14</lastmod></url>
@@ -20,22 +20,30 @@
   <url><loc>https://webanatomy.vercel.app/terms/dns-records</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/ip-address</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/http</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/https-tls</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/web-server</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/https-tls</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/web-server</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/cdn</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/edge</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/static-site</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/dynamic-site</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/caching</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/serverless</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/caching</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/serverless</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/redirect</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/status-codes</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/api</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/database</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/auth</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/environment-variables</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/third-party</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/webhook</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/status-codes</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/load-balancer</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/api</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/database</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/auth</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/environment-variables</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/third-party</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/webhook</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/queue</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/database-index</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/transaction</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/session</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/cookie</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/rate-limit</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/idempotency</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/html-document</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/head</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/semantic-html</loc><lastmod>2026-10-14</lastmod></url>
@@ -46,35 +54,50 @@
   <url><loc>https://webanatomy.vercel.app/terms/design-tokens</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/web-fonts</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/javascript</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/events</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/events</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/fetch</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/framework</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/rendering</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/rendering</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/images</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/svg</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/favicon</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/title-tag</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/meta-description</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/title-tag</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/meta-description</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/canonical</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/robots-meta</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/robots-txt</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/sitemap</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/robots-meta</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/robots-txt</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/sitemap</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/open-graph</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/structured-data</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/core-web-vitals</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/internal-links</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/backlinks</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/search-console</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/geo</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/llms-txt</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/performance</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/structured-data</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/core-web-vitals</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/internal-links</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/backlinks</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/search-console</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/geo</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/llms-txt</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/crawler</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/search-index</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/performance</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/accessibility</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/security-headers</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/analytics</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/security-headers</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/analytics</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/lighthouse</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/monitoring</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/git</loc><lastmod>2026-10-14</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/branch</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/ci-cd</loc><lastmod>2026-10-14</lastmod></url>
-  <url><loc>https://webanatomy.vercel.app/terms/preview-deploy</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/ci-cd</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/preview-deploy</loc><lastmod>2026-12-18</lastmod></url>
   <url><loc>https://webanatomy.vercel.app/terms/ssg</loc><lastmod>2026-10-14</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/feature-flag</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/rollback</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/token</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/context-window</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/prompt</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/hallucination</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/embedding</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/rag</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/fine-tuning</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/ai-agent</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/mcp</loc><lastmod>2026-12-18</lastmod></url>
+  <url><loc>https://webanatomy.vercel.app/terms/prompt-injection</loc><lastmod>2026-12-18</lastmod></url>
 </urlset>

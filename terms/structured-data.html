@@ -4,9 +4,9 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Structured data (JSON-LD): Machine-readable facts about the page, in schema.org vocabulary · Anatomy of a Website</title>
-  <meta name="description" content="Machine-readable facts about the page, in schema.org vocabulary. Instead of leaving machines to infer 'this is a person who works at X', you state it. Person, Organization, Article, Product, FAQPage and BreadcrumbList can earn rich results, and they give AI systems facts they can parse reliably.…">
+  <meta name="description" content="Machine-readable facts about the page, in schema.org vocabulary. Instead of leaving machines to infer 'this is a person who works at X', you state it. Google says valid markup makes a page eligible for rich results for supported types such as Article, Product, Event, Breadcrumb and Local business,…">
   <meta property="og:title" content="Structured data (JSON-LD): Machine-readable facts about the page, in schema.org vocabulary · Anatomy of a Website">
-  <meta property="og:description" content="Machine-readable facts about the page, in schema.org vocabulary. Instead of leaving machines to infer 'this is a person who works at X', you state it. Person, Organization, Article, Product, FAQPage and BreadcrumbList can earn rich results, and they give AI systems facts they can parse reliably.…">
+  <meta property="og:description" content="Machine-readable facts about the page, in schema.org vocabulary. Instead of leaving machines to infer 'this is a person who works at X', you state it. Google says valid markup makes a page eligible for rich results for supported types such as Article, Product, Event, Breadcrumb and Local business,…">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://webanatomy.vercel.app/terms/structured-data">
   <meta property="og:image" content="https://webanatomy.vercel.app/og/structured-data.png">
@@ -20,7 +20,7 @@
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="preload" href="/fonts/poppins-regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="/style.css?v=be9322a953">
+  <link rel="stylesheet" href="/style.css?v=db19ff06ff">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -38,7 +38,7 @@
       "name": "Chae Kim",
       "url": "https://chaekim.vercel.app/"
     },
-    "dateModified": "2026-10-14"
+    "dateModified": "2026-12-18"
   }
   </script>
 </head>
@@ -63,7 +63,7 @@
     <h1>Structured data (JSON-LD)</h1>
     <p class="lede">Machine-readable facts about the page, in schema.org vocabulary.</p>
     <div class="tp-body" style="--c:var(--l-seo)">
-      <p>Instead of leaving machines to infer 'this is a person who works at X', you state it. Person, Organization, Article, Product, FAQPage and BreadcrumbList can earn rich results, and they give AI systems facts they can parse reliably. sameAs links connect your site to your other profiles.</p>
+      <p>Instead of leaving machines to infer 'this is a person who works at X', you state it. Google says valid markup makes a page eligible for rich results for supported types such as Article, Product, Event, Breadcrumb and Local business, but doesn't guarantee them. Not every type has one: Google stopped showing FAQ rich results in 2026, and Person has no rich result of its own (the closest is Profile page). Organization markup can feed details such as your name and logo into results. Google says its AI features in Search need no special markup. sameAs links connect your site to your other profiles.</p>
       <pre class="code"><code>&lt;script type=&quot;application/ld+json&quot;&gt;
 {
   &quot;@context&quot;: &quot;https://schema.org&quot;,
@@ -76,14 +76,16 @@
     </div>
     <h2>Related terms</h2>
     <div class="chips"><a class="chip" href="/terms/geo"><span class="dot" style="background:var(--l-seo)"></span>GEO (generative engine optimization)</a> <a class="chip" href="/terms/head"><span class="dot" style="background:var(--l-html)"></span>&lt;head&gt;</a> <a class="chip" href="/terms/search-console"><span class="dot" style="background:var(--l-seo)"></span>Search Console</a></div>
+    <h2>See it in pictures</h2>
+    <p><a href="/search-and-ai-answers#sr-understood">Being understood</a>, on the <a href="/search-and-ai-answers">How search and AI answers find you</a> page.</p>
     <h2>Where it shows up in a page load</h2>
     <ol class="tp-steps">
-      <li><b>Step 11: Meanwhile: the crawlers.</b> Googlebot and AI crawlers make the same trip. They read robots.txt and the sitemap, fetch each page and read the head (title, description, canonical, structured data) and the content. That is everything search results and AI answers have to work with, so SEO and GEO start with the website itself.</li>
+      <li><b>Step 11: Meanwhile: the crawlers.</b> Googlebot and AI crawlers make a similar trip. Well-behaved ones check robots.txt, may use the sitemap to find pages, fetch each page and read the head (title, description, canonical, structured data) and the content. That is much of what search results and AI answers have to work with, so SEO and GEO start with the website itself.</li>
     </ol>
     <p><a href="/#journey">Watch the full request journey →</a></p>
     <h2>More in SEO &amp; GEO</h2>
     <p class="tp-layer">How search engines and AI systems find, read and describe the site.</p>
-    <div class="chips"><a class="chip" href="/terms/title-tag"><span class="dot" style="background:var(--l-seo)"></span>Title tag</a> <a class="chip" href="/terms/meta-description"><span class="dot" style="background:var(--l-seo)"></span>Meta description</a> <a class="chip" href="/terms/canonical"><span class="dot" style="background:var(--l-seo)"></span>Canonical URL</a> <a class="chip" href="/terms/robots-meta"><span class="dot" style="background:var(--l-seo)"></span>Robots meta / noindex</a> <a class="chip" href="/terms/robots-txt"><span class="dot" style="background:var(--l-seo)"></span>robots.txt</a> <a class="chip" href="/terms/sitemap"><span class="dot" style="background:var(--l-seo)"></span>Sitemap</a> <a class="chip" href="/terms/open-graph"><span class="dot" style="background:var(--l-seo)"></span>Open Graph &amp; social cards</a> <a class="chip" href="/terms/core-web-vitals"><span class="dot" style="background:var(--l-seo)"></span>Core Web Vitals</a> <a class="chip" href="/terms/internal-links"><span class="dot" style="background:var(--l-seo)"></span>Internal links</a> <a class="chip" href="/terms/backlinks"><span class="dot" style="background:var(--l-seo)"></span>Backlinks</a> <a class="chip" href="/terms/search-console"><span class="dot" style="background:var(--l-seo)"></span>Search Console</a> <a class="chip" href="/terms/geo"><span class="dot" style="background:var(--l-seo)"></span>GEO (generative engine optimization)</a> <a class="chip" href="/terms/llms-txt"><span class="dot" style="background:var(--l-seo)"></span>llms.txt</a></div>
+    <div class="chips"><a class="chip" href="/terms/title-tag"><span class="dot" style="background:var(--l-seo)"></span>Title tag</a> <a class="chip" href="/terms/meta-description"><span class="dot" style="background:var(--l-seo)"></span>Meta description</a> <a class="chip" href="/terms/canonical"><span class="dot" style="background:var(--l-seo)"></span>Canonical URL</a> <a class="chip" href="/terms/robots-meta"><span class="dot" style="background:var(--l-seo)"></span>Robots meta / noindex</a> <a class="chip" href="/terms/robots-txt"><span class="dot" style="background:var(--l-seo)"></span>robots.txt</a> <a class="chip" href="/terms/sitemap"><span class="dot" style="background:var(--l-seo)"></span>Sitemap</a> <a class="chip" href="/terms/open-graph"><span class="dot" style="background:var(--l-seo)"></span>Open Graph &amp; social cards</a> <a class="chip" href="/terms/core-web-vitals"><span class="dot" style="background:var(--l-seo)"></span>Core Web Vitals</a> <a class="chip" href="/terms/internal-links"><span class="dot" style="background:var(--l-seo)"></span>Internal links</a> <a class="chip" href="/terms/backlinks"><span class="dot" style="background:var(--l-seo)"></span>Backlinks</a> <a class="chip" href="/terms/search-console"><span class="dot" style="background:var(--l-seo)"></span>Search Console</a> <a class="chip" href="/terms/geo"><span class="dot" style="background:var(--l-seo)"></span>GEO (generative engine optimization)</a> <a class="chip" href="/terms/llms-txt"><span class="dot" style="background:var(--l-seo)"></span>llms.txt</a> <a class="chip" href="/terms/crawler"><span class="dot" style="background:var(--l-seo)"></span>Crawler</a> <a class="chip" href="/terms/search-index"><span class="dot" style="background:var(--l-seo)"></span>Search index</a></div>
     <p class="tp-back"><a href="/#structured-data">Open in the interactive encyclopedia →</a></p>
   </main>
 

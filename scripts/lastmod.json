@@ -28,12 +28,12 @@
     "date": "2026-10-14"
   },
   "https-tls": {
-    "hash": "490c1498d9f5",
-    "date": "2026-10-14"
+    "hash": "68bdbb377132",
+    "date": "2026-12-18"
   },
   "web-server": {
-    "hash": "1b027cb8854d",
-    "date": "2026-10-14"
+    "hash": "fd12eaf25100",
+    "date": "2026-12-18"
   },
   "cdn": {
     "hash": "c0f413594ea4",
@@ -52,44 +52,76 @@
     "date": "2026-10-14"
   },
   "caching": {
-    "hash": "560ab0cc7086",
-    "date": "2026-10-14"
+    "hash": "9bf4dd6b216b",
+    "date": "2026-12-18"
   },
   "serverless": {
-    "hash": "130028e1b234",
-    "date": "2026-10-14"
+    "hash": "72f41378b10f",
+    "date": "2026-12-18"
   },
   "redirect": {
     "hash": "8c2647faf709",
     "date": "2026-10-14"
   },
   "status-codes": {
-    "hash": "f1864edb52ea",
-    "date": "2026-10-14"
+    "hash": "217173d4523c",
+    "date": "2026-12-18"
+  },
+  "load-balancer": {
+    "hash": "5f3a89da18c8",
+    "date": "2026-12-18"
   },
   "api": {
-    "hash": "4787e87c2df0",
-    "date": "2026-10-14"
+    "hash": "d9316394e5af",
+    "date": "2026-12-18"
   },
   "database": {
-    "hash": "ee221561bba2",
-    "date": "2026-10-14"
+    "hash": "3973d51a6893",
+    "date": "2026-12-18"
   },
   "auth": {
-    "hash": "b9c2fee869ed",
-    "date": "2026-10-14"
+    "hash": "98ea23d7cd7b",
+    "date": "2026-12-18"
   },
   "environment-variables": {
-    "hash": "2d08d03adedd",
-    "date": "2026-10-14"
+    "hash": "e74c5464223a",
+    "date": "2026-12-18"
   },
   "third-party": {
-    "hash": "7602c79c026c",
-    "date": "2026-10-14"
+    "hash": "860f3b4bf54e",
+    "date": "2026-12-18"
   },
   "webhook": {
-    "hash": "64abafad5213",
-    "date": "2026-10-14"
+    "hash": "dc3651280149",
+    "date": "2026-12-18"
+  },
+  "queue": {
+    "hash": "10149fa4f31e",
+    "date": "2026-12-18"
+  },
+  "database-index": {
+    "hash": "d33e6ab0d982",
+    "date": "2026-12-18"
+  },
+  "transaction": {
+    "hash": "02ac4fb8c103",
+    "date": "2026-12-18"
+  },
+  "session": {
+    "hash": "22b8706874a0",
+    "date": "2026-12-18"
+  },
+  "cookie": {
+    "hash": "3d009bb34e47",
+    "date": "2026-12-18"
+  },
+  "rate-limit": {
+    "hash": "08fdf453276e",
+    "date": "2026-12-18"
+  },
+  "idempotency": {
+    "hash": "9e3a1c38377b",
+    "date": "2026-12-18"
   },
   "html-document": {
     "hash": "047f3f246caf",
@@ -132,8 +164,8 @@
     "date": "2026-10-14"
   },
   "events": {
-    "hash": "f7609818055c",
-    "date": "2026-10-14"
+    "hash": "c07151fbff89",
+    "date": "2026-12-18"
   },
   "fetch": {
     "hash": "69b097d2bf1b",
@@ -144,8 +176,8 @@
     "date": "2026-10-14"
   },
   "rendering": {
-    "hash": "38a86374aba1",
-    "date": "2026-10-14"
+    "hash": "6cf621d7a88a",
+    "date": "2026-12-18"
   },
   "images": {
     "hash": "3c97d2c9f64e",
@@ -160,80 +192,92 @@
     "date": "2026-10-14"
   },
   "title-tag": {
-    "hash": "86de549332ac",
-    "date": "2026-10-14"
+    "hash": "d622cdb66f0a",
+    "date": "2026-12-18"
   },
   "meta-description": {
-    "hash": "ae4c5223c28a",
-    "date": "2026-10-14"
+    "hash": "b29323619e0e",
+    "date": "2026-12-18"
   },
   "canonical": {
     "hash": "782360b17f82",
     "date": "2026-10-14"
   },
   "robots-meta": {
-    "hash": "49738678a71a",
-    "date": "2026-10-14"
+    "hash": "fddc2c209229",
+    "date": "2026-12-18"
   },
   "robots-txt": {
-    "hash": "9b82abad421e",
-    "date": "2026-10-14"
+    "hash": "ab776bea2c58",
+    "date": "2026-12-18"
   },
   "sitemap": {
-    "hash": "edd330c88a4a",
-    "date": "2026-10-14"
+    "hash": "2f806c74a8ba",
+    "date": "2026-12-18"
   },
   "open-graph": {
     "hash": "e702902db3ed",
     "date": "2026-10-14"
   },
   "structured-data": {
-    "hash": "310532b25492",
-    "date": "2026-10-14"
+    "hash": "6202e62861ba",
+    "date": "2026-12-18"
   },
   "core-web-vitals": {
-    "hash": "61e921cfb562",
-    "date": "2026-10-14"
+    "hash": "b28b266913fa",
+    "date": "2026-12-18"
   },
   "internal-links": {
-    "hash": "4e1d368f5881",
-    "date": "2026-10-14"
+    "hash": "0c6fe5ecd3f7",
+    "date": "2026-12-18"
   },
   "backlinks": {
-    "hash": "ce88ade9d169",
-    "date": "2026-10-14"
+    "hash": "53bd6a4d246a",
+    "date": "2026-12-18"
   },
   "search-console": {
-    "hash": "8973fb56fdcc",
-    "date": "2026-10-14"
+    "hash": "fc24e30c773d",
+    "date": "2026-12-18"
   },
   "geo": {
-    "hash": "6ed6d9f2364d",
-    "date": "2026-10-14"
+    "hash": "1ea233f78ae0",
+    "date": "2026-12-18"
   },
   "llms-txt": {
-    "hash": "58edb46849b8",
-    "date": "2026-10-14"
+    "hash": "d7441b16235d",
+    "date": "2026-12-18"
+  },
+  "crawler": {
+    "hash": "b7076bbf018b",
+    "date": "2026-12-18"
+  },
+  "search-index": {
+    "hash": "16b28643e150",
+    "date": "2026-12-18"
   },
   "performance": {
-    "hash": "a437308611f5",
-    "date": "2026-10-14"
+    "hash": "8a770c743d9d",
+    "date": "2026-12-18"
   },
   "accessibility": {
     "hash": "ab178f002cfd",
     "date": "2026-10-14"
   },
   "security-headers": {
-    "hash": "8eef760e5fe7",
-    "date": "2026-10-14"
+    "hash": "a74b5444afc0",
+    "date": "2026-12-18"
   },
   "analytics": {
-    "hash": "cd24b8ed6be2",
-    "date": "2026-10-14"
+    "hash": "c955b6c1de93",
+    "date": "2026-12-18"
   },
   "lighthouse": {
     "hash": "742fd89af7c4",
     "date": "2026-10-14"
+  },
+  "monitoring": {
+    "hash": "e043500c14bc",
+    "date": "2026-12-18"
   },
   "git": {
     "hash": "62ea367999eb",
@@ -244,63 +288,111 @@
     "date": "2026-10-14"
   },
   "ci-cd": {
-    "hash": "04805cbbfa03",
-    "date": "2026-10-14"
+    "hash": "2981d06023c6",
+    "date": "2026-12-18"
   },
   "preview-deploy": {
-    "hash": "3de48b4ef399",
-    "date": "2026-10-14"
+    "hash": "614cc866a15e",
+    "date": "2026-12-18"
   },
   "ssg": {
     "hash": "e946cfd231d2",
     "date": "2026-10-14"
   },
+  "feature-flag": {
+    "hash": "4726d77be4fa",
+    "date": "2026-12-18"
+  },
+  "rollback": {
+    "hash": "8ea5cee8d6ac",
+    "date": "2026-12-18"
+  },
+  "token": {
+    "hash": "83cea3b0823a",
+    "date": "2026-12-18"
+  },
+  "context-window": {
+    "hash": "2e0515ada5ee",
+    "date": "2026-12-18"
+  },
+  "prompt": {
+    "hash": "5e583d6f7c7b",
+    "date": "2026-12-18"
+  },
+  "hallucination": {
+    "hash": "4fb7f872c35b",
+    "date": "2026-12-18"
+  },
+  "embedding": {
+    "hash": "087e4fdaec23",
+    "date": "2026-12-18"
+  },
+  "rag": {
+    "hash": "845e7c120940",
+    "date": "2026-12-18"
+  },
+  "fine-tuning": {
+    "hash": "3f4ea93a3193",
+    "date": "2026-12-18"
+  },
+  "ai-agent": {
+    "hash": "09840185b97b",
+    "date": "2026-12-18"
+  },
+  "mcp": {
+    "hash": "13868e92f1bc",
+    "date": "2026-12-18"
+  },
+  "prompt-injection": {
+    "hash": "1d2cdb47a8d2",
+    "date": "2026-12-18"
+  },
   "page:/": {
-    "hash": "68c1645d2318",
+    "hash": "dc08804f2eaa",
     "date": "2026-12-18"
   },
   "page:/basics": {
-    "hash": "49046e68697c",
-    "date": "2026-11-07"
+    "hash": "34902fa3b624",
+    "date": "2026-12-18"
   },
   "page:/testing-launching-and-monitoring": {
-    "hash": "83e300ba5c73",
+    "hash": "9d8599c2b28b",
     "date": "2026-12-18"
   },
   "page:/search-and-ai-answers": {
-    "hash": "4326575d2e86",
+    "hash": "de4a2ef1ec08",
     "date": "2026-12-18"
   },
   "page:/api-calls": {
-    "hash": "805cd268714e",
+    "hash": "866cb70f6b26",
     "date": "2026-12-18"
   },
   "page:/databases": {
-    "hash": "69f1af889402",
+    "hash": "5bf3a7d421f1",
     "date": "2026-12-18"
   },
   "page:/logins-and-security": {
-    "hash": "a67216e4e48f",
+    "hash": "0814dd0b1223",
     "date": "2026-12-18"
   },
   "page:/events-and-background-work": {
-    "hash": "df6908554306",
+    "hash": "dba9093295b0",
     "date": "2026-12-18"
   },
   "page:/systems-design": {
-    "hash": "8ddc08da2ef5",
+    "hash": "80a0ea881929",
     "date": "2026-12-18"
   },
   "page:/how-ai-models-work": {
-    "hash": "a8d0181212cb",
+    "hash": "9a8392492040",
     "date": "2026-12-18"
   },
   "page:/prompting": {
-    "hash": "4860d701d772",
+    "hash": "87d1683f5fc1",
     "date": "2026-12-18"
   },
   "page:/agents": {
-    "hash": "202bb491a76f",
+    "hash": "df29830f620a",
     "date": "2026-12-18"
   }
 }

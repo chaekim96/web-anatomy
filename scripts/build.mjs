@@ -126,6 +126,21 @@ const AUTHOR = { "@type": "Person", "name": "Chae Kim", "url": "https://chaekim.
 const SET = { "@type": "DefinedTermSet", "name": "Anatomy of a Website: Encyclopedia", "url": `${SITE}/terms` };
 const chip = id => `<a class="chip" href="/terms/${id}"><span class="dot" style="background:var(--l-${byId[id].layer})"></span>${esc(byId[id].term)}</a>`;
 
+// A term can point at one picture in a deep dive: pic: "<page-slug>#<figure-id>". The figure's own
+// heading becomes the link text, so the link can't drift from the page. A bad slug or id stops the build.
+const picLink = t => {
+  if (!t.pic) return "";
+  const [slug, fig] = t.pic.split("#");
+  const stop = ROUTES.flatMap(r => r.stops).find(st => st.page === slug);
+  if (!stop || !fig) throw new Error(`${t.id}: pic "${t.pic}" needs <page-slug>#<figure-id> for a page listed in START`);
+  const src = readFileSync(p(`pages/${slug}.html`), "utf8");
+  const m = src.match(new RegExp(`<figure class="sd"[^>]*id="${reEsc(fig)}"[\\s\\S]*?<h([23])>(.*?)</h\\1>`));
+  if (!m) throw new Error(`${t.id}: no figure "${fig}" in pages/${slug}.html`);
+  return `    <h2>See it in pictures</h2>
+    <p><a href="/${slug}#${fig}">${m[2]}</a>, on the <a href="/${slug}">${esc(stop.title)}</a> page.</p>
+`;
+};
+
 /* ── 1 · one page per term ───────────────────────────── */
 mkdirSync(p("terms"), { recursive: true });
 const keep = new Set(["index.html"]);
@@ -154,7 +169,7 @@ for (const t of TERMS) {
     <div class="tp-body" style="--c:var(--l-${t.layer})">
       <p>${esc(t.body)}</p>
 ${t.code ? `      <pre class="code"><code>${esc(t.code)}</code></pre>\n` : ""}    </div>
-${related.length ? `    <h2>Related terms</h2>\n    <div class="chips">${related.map(chip).join(" ")}</div>\n` : ""}${steps.length ? `    <h2>Where it shows up in a page load</h2>
+${related.length ? `    <h2>Related terms</h2>\n    <div class="chips">${related.map(chip).join(" ")}</div>\n` : ""}${picLink(t)}${steps.length ? `    <h2>Where it shows up in a page load</h2>
     <ol class="tp-steps">
 ${steps.map(([s, i]) => `      <li><b>Step ${i + 1}: ${esc(s.title)}.</b> ${esc(s.text)}</li>`).join("\n")}
     </ol>
@@ -173,16 +188,16 @@ for (const f of readdirSync(p("terms"))) if (!keep.has(f)) { unlinkSync(p(`terms
 /* ── 2 · A–Z index of all terms ──────────────────────── */
 const indexDate = Object.values(nextLm).map(x => x.date).sort().pop();
 write("terms/index.html", head({
-  title: `Encyclopedia: ${TERMS.length} web terms, explained simply · Anatomy of a Website`,
-  desc: `Plain-English definitions of ${TERMS.length} terms that make up a website, from DNS and CDNs to canonical tags, structured data and GEO.`,
+  title: `Encyclopedia: ${TERMS.length} web and AI terms, explained simply · Anatomy of a Website`,
+  desc: `Plain-English definitions of ${TERMS.length} terms behind a website and the AI that now reads it, from DNS and CDNs to canonical tags, structured data, GEO and RAG.`,
   url: `${SITE}/terms`, type: "website",
   ld: { "@context": "https://schema.org", ...SET, "author": AUTHOR,
     "hasDefinedTerm": TERMS.map(t => ({ "@type": "DefinedTerm", "name": t.term, "url": `${SITE}/terms/${t.id}` })) }
 }) + `
   <main id="main" class="wrap tp">
     <p class="eyebrow">Encyclopedia</p>
-    <h1>${TERMS.length} web terms, explained simply</h1>
-    <p class="lede">Every part of a website, grouped by layer. Each term has a plain-English definition, how it works and a real snippet.</p>
+    <h1>${TERMS.length} web and AI terms, explained simply</h1>
+    <p class="lede">Every part of a website, plus the AI words that come up around it, grouped by layer. Each term has a plain-English definition, how it works and a real snippet.</p>
 ${LAYERS.map(L => {
   const ts = TERMS.filter(t => t.layer === L.id);
   return ts.length ? `    <section class="tp-group" style="--c:var(--l-${L.id})">
