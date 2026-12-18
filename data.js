@@ -384,6 +384,7 @@ window.START = [
   { id: "ai", name: "How AI works", hue: "assets", stops: [
     { title: "How AI models work", page: "how-ai-models-work", summary: "How a chat helper writes, what it has learned and can see, why it makes things up, and how looking things up helps, told through a coffee shop.",
       description: "How AI models work, step by step: writing one piece at a time, tokens, training, the context window, why models make things up, looking facts up first (RAG), and when to look up or fine-tune. Explained with a coffee shop." },
-    { title: "Prompting" },
+    { title: "Prompting", page: "prompting", summary: "How to ask an AI model for what you want: clear parts, examples, fixed shapes, the right context, steps and tests, told through a coffee shop.",
+      description: "How prompting works, step by step: why vague prompts give vague answers, building a prompt from task, background, rules and format, showing examples, asking for a fixed shape, giving the right context, splitting big jobs and testing every change. Explained with a coffee shop." },
     { title: "Agents" } ] }
 ];
