@@ -376,7 +376,8 @@ window.START = [
       description: "How databases work, step by step: why an app needs one, how tables link, how a SQL query picks rows, how an index speeds lookups, what a transaction guarantees and how to pick a kind. Explained with a coffee shop." },
     { title: "Logins and security", page: "logins-and-security", summary: "Who you are, what you may do, and how a site keeps both safe, told through a coffee shop.",
       description: "How logins and security work, step by step: authentication versus authorization, storing passwords safely, session cookies, Sign in with a provider, two-step verification and passkeys, and the common ways in with their fixes. Explained with a coffee shop." },
-    { title: "Events and background work" },
+    { title: "Events and background work", page: "events-and-background-work", summary: "What can wait, queues, retries, announcements, webhooks and schedules, told through a coffee shop.",
+      description: "How events and background work run, step by step: what must finish before a reply, queues and workers, retries and dead-letter queues, publish and subscribe, polling versus webhooks versus live connections, and scheduled jobs. Explained with a coffee shop." },
     { title: "Systems design" } ] },
   { id: "ai", name: "How AI works", hue: "assets", stops: [
     { title: "How AI models work" },
