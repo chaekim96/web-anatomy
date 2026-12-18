@@ -7,11 +7,13 @@
 
 **[Try it live →](https://webanatomy.vercel.app)**
 
-**Live:** https://webanatomy.vercel.app
-
 An illustrated, growing encyclopedia of how a website works, from the DNS lookup to the pixels, and from the `<head>` tag to search results and AI answers.
 
 **The idea:** SEO and GEO start with the website. If the foundation is weak, no keyword strategy or AI optimization can fix it.
+
+## Screenshots
+
+![The home page: the title Anatomy of a Website, the line "SEO and GEO start with the website", and the start of "The journey of a request".](docs/screenshots/home.jpg)
 
 ## What's inside
 
@@ -60,6 +62,10 @@ All content lives in [`data.js`](data.js). Add an object to `TERMS`:
 `pic` is optional. It points at one figure in a deep-dive page (`<page-slug>#<figure-id>`); the term page shows a link using that figure's own heading, and the build stops if the page or figure doesn't exist. `layer` must be an id from `LAYERS`. Give a layer `stack: false` to keep it out of the homepage layer picture.
 
 Then run `node scripts/build.mjs`.
+
+## Status
+
+Live and still growing. Today it has 87 encyclopedia terms and 10 deep-dive pages, and new pages are added one at a time. There are no automated tests: the `pre-push` hook only checks that the build output is up to date. Rendering share cards needs Chrome.
 
 ---
 
