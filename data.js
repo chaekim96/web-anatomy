@@ -382,7 +382,8 @@ window.START = [
     { title: "Systems design", page: "systems-design", summary: "How a growing app adds caches, servers, database copies and queues, and what each costs, told through a coffee shop.",
       description: "How systems design works, step by step: starting simple, caches, load balancers and more servers, database read copies, health checks and failover, and the whole design with what each piece costs. Explained with a coffee shop." } ] },
   { id: "ai", name: "How AI works", hue: "assets", stops: [
-    { title: "How AI models work" },
+    { title: "How AI models work", page: "how-ai-models-work", summary: "How a chat helper writes, what it has learned and can see, why it makes things up, and how looking things up helps, told through a coffee shop.",
+      description: "How AI models work, step by step: writing one piece at a time, tokens, training, the context window, why models make things up, looking facts up first (RAG), and when to look up or fine-tune. Explained with a coffee shop." },
     { title: "Prompting" },
     { title: "Agents" } ] }
 ];
