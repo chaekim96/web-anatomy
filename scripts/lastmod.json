@@ -256,12 +256,16 @@
     "date": "2026-10-14"
   },
   "page:/": {
-    "hash": "771408eec721",
+    "hash": "44f079d2a53d",
     "date": "2026-12-18"
   },
   "page:/basics": {
     "hash": "49046e68697c",
     "date": "2026-11-07"
+  },
+  "page:/testing-launching-and-monitoring": {
+    "hash": "c7589ecdafa0",
+    "date": "2026-12-18"
   },
   "page:/api-calls": {
     "hash": "805cd268714e",
