@@ -256,7 +256,7 @@
     "date": "2026-10-14"
   },
   "page:/": {
-    "hash": "478ef5718805",
+    "hash": "3ce1af3f66de",
     "date": "2026-12-18"
   },
   "page:/basics": {
@@ -288,11 +288,15 @@
     "date": "2026-12-18"
   },
   "page:/how-ai-models-work": {
-    "hash": "aa88ce2e831b",
+    "hash": "a8d0181212cb",
     "date": "2026-12-18"
   },
   "page:/prompting": {
-    "hash": "8394245354f1",
+    "hash": "4860d701d772",
+    "date": "2026-12-18"
+  },
+  "page:/agents": {
+    "hash": "0005d6fbca18",
     "date": "2026-12-18"
   }
 }

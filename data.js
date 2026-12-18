@@ -386,5 +386,5 @@ window.START = [
       description: "How AI models work, step by step: writing one piece at a time, tokens, training, the context window, why models make things up, looking facts up first (RAG), and when to look up or fine-tune. Explained with a coffee shop." },
     { title: "Prompting", page: "prompting", summary: "How to ask an AI model for what you want: clear parts, examples, fixed shapes, the right context, steps and tests, told through a coffee shop.",
       description: "How prompting works, step by step: why vague prompts give vague answers, building a prompt from task, background, rules and format, showing examples, asking for a fixed shape, giving the right context, splitting big jobs and testing every change. Explained with a coffee shop." },
-    { title: "Agents" } ] }
+    { title: "Agents", page: "agents", summary: "What an AI agent is, how to build one, how chat and voice agents work, and how to keep them safe.", description: "AI agents, step by step: the loop, script versus chatbot versus agent, the parts, six steps to build one, how tools are used, chat and voice agents, hidden instructions and when to use a team." } ] }
 ];

@@ -203,7 +203,7 @@ const mapHtml = () => `<section id="start" class="block wrap start" aria-labelle
       <div class="block-head">
         <div>
           <h2 id="start-h">Where to start</h2>
-          <p>Three routes through this site. Pick the question you have; each stop is one short page with pictures. Stops marked “Coming soon” are still being written.</p>
+          <p>Three routes through this site. Pick the question you have; each stop is one short page with pictures.${ROUTES.some(r => r.stops.some(st => !st.page && !st.href)) ? " Stops marked “Coming soon” are still being written." : ""}</p>
         </div>
       </div>
       <div class="routes">
